@@ -1,0 +1,27 @@
+def Nat = ind @Nat: Set {
+    @zero
+    @succ(pred: Nat)
+};
+def zero = vcon(0, @zero, Nat);
+def succ = vcon(1, @succ, Nat);
+
+def Unit = ind @Unit: Set { @unit };
+def unit = vcon(0, @unit, Unit);
+
+def ThunkyNat = ind @ThunkyNat: Set {
+    @zero
+    @succ(predThunk: For(_: Unit): ThunkyNat)
+};
+def thunkyZero = vcon(0, @zero, ThunkyNat);
+def thunkySucc = vcon(1, @succ, ThunkyNat);
+
+func thunkyNatToNat(dec thunky: ThunkyNat): Nat {
+    match thunky
+    return {
+        Nat
+    } case @zero {
+        zero
+    } case @succ(predThunk) {
+        succ(thunkyNatToNat(predThunk(unit)))
+    }
+}

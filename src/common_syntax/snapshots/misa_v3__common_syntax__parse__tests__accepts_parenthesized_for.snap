@@ -1,0 +1,77 @@
+---
+source: misa_v3/src/common_syntax/parse.rs
+expression: term
+---
+Call(
+    Call {
+        callee: Group(
+            Group {
+                parens: (
+                    token::LParen(at: parenthesizedFor.octo:(1,1,[0] to 1,2,[1])),
+                    token::RParen(at: parenthesizedFor.octo:(1,22,[21] to 1,23,[22])),
+                ),
+                term: Forall(
+                    Forall {
+                        for_kw: token::ForKw(at: parenthesizedFor.octo:(1,2,[1] to 1,5,[4])),
+                        params: Some(
+                            DelimitedCommaSeparatedNodes {
+                                delimiters: (
+                                    token::LParen(at: parenthesizedFor.octo:(1,5,[4] to 1,6,[5])),
+                                    token::RParen(at: parenthesizedFor.octo:(1,14,[13] to 1,15,[14])),
+                                ),
+                                nodes: [
+                                    Param {
+                                        label_and_or_name: Name(
+                                            SoftNameNode {
+                                                raw: NonUnderscore(
+                                                    SimpleNameChain(
+                                                        SimpleNameChain {
+                                                            value: T,
+                                                            span: parenthesizedFor.octo:(1,6,[5] to 1,7,[6]),
+                                                        },
+                                                    ),
+                                                ),
+                                            },
+                                        ),
+                                        colon: token::Colon(at: parenthesizedFor.octo:(1,7,[6] to 1,8,[7])),
+                                        type_: Universe(
+                                            Universe {
+                                                universe: Prop1,
+                                                span: parenthesizedFor.octo:(1,9,[8] to 1,14,[13]),
+                                            },
+                                        ),
+                                    },
+                                ],
+                                post_node_commas: [],
+                            },
+                        ),
+                        colon: token::Colon(at: parenthesizedFor.octo:(1,15,[14] to 1,16,[15])),
+                        output_type: Universe(
+                            Universe {
+                                universe: Prop1,
+                                span: parenthesizedFor.octo:(1,17,[16] to 1,22,[21]),
+                            },
+                        ),
+                    },
+                ),
+            },
+        ),
+        args: DelimitedCommaSeparatedNodes {
+            delimiters: (
+                token::LParen(at: parenthesizedFor.octo:(1,23,[22] to 1,24,[23])),
+                token::RParen(at: parenthesizedFor.octo:(1,27,[26] to 1,28,[27])),
+            ),
+            nodes: [
+                Value(
+                    Universe(
+                        Universe {
+                            universe: Set,
+                            span: parenthesizedFor.octo:(1,24,[23] to 1,27,[26]),
+                        },
+                    ),
+                ),
+            ],
+            post_node_commas: [],
+        },
+    },
+)

@@ -1,0 +1,31 @@
+def WeirdPair = func WeirdPair(A: Set, B: Prop): Prop {
+    ind @WeirdPair: Prop {
+        @weirdPair(a: A, b: B)
+    }
+};
+
+def Nat = ind @Nat: Set {
+    @zero
+    @succ(n: Nat)
+};
+
+def ENat = ind @ENat: Prop {
+    @eZero
+    @eSucc(n: ENat)
+};
+
+def NatAndENat = WeirdPair(Nat, ENat);
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+
+func natAndENatToBool(pair: NatAndENat): Bool {
+    match pair
+    return {
+        Bool
+    } case @weirdPair(_, _) {
+        vcon(0, @false, Bool)
+    }
+}

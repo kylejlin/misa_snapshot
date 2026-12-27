@@ -1,0 +1,149 @@
+// Ind demos
+
+def indDemo = ind @Foo: Prop {};
+
+def indDemo = ind @_: Prop {};
+
+def indDemo = func ind_/shortTags/shortSelectors(foo: Prop, baz: Prop, Lorem: Prop, Ipsum: Prop): For(lorem: Lorem, ipsum: Ipsum): Prop {
+    ind<foo, @bar: baz> @Foo[lorem: Lorem, ipsum: Ipsum]: Prop {}
+};
+
+def indDemo = func ind_/shortTags/longSelectors(foo: Prop, baz: Prop, Lorem: Prop, Ipsum: Prop, Sit: Prop, Amet: Prop, Hogehoge: Prop, Piyopiyo: Prop): For(lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo): Prop {
+    ind<foo, @bar: baz> @Foo[lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo]: Prop {}
+};
+
+def indDemo = func ind_/longTags/shortSelectors(foo: Prop, baz: Prop, dolor: Prop, amet: Prop, ergosum: Prop, piyopiyo: Prop, waywayway: Prop, Lorem: Prop, Ipsum: Prop): For(lorem: Lorem, ipsum: Ipsum): Prop {
+    ind<foo, @bar: baz, @ipsum: dolor, @sit: amet, @cogito: ergosum, @hogehoge: piyopiyo, @ponponpon: waywayway> @Foo[lorem: Lorem, ipsum: Ipsum]: Prop {}
+};
+
+def indDemo = func ind_/longTags/longSelectors(foo: Prop, baz: Prop, dolor: Prop, amet: Prop, ergosum: Prop, piyopiyo: Prop, waywayway: Prop, Lorem: Prop, Ipsum: Prop, Sit: Prop, Amet: Prop, Hogehoge: Prop, Piyopiyo: Prop): For(lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo): Prop {
+    ind<foo, @bar: baz, @ipsum: dolor, @sit: amet, @cogito: ergosum, @hogehoge: piyopiyo, @ponponpon: waywayway> @Foo[lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo]: Prop {}
+};
+
+def indDemo = func ind_/recursorRename(foo: Prop, baz: Prop, dolor: Prop, amet: Prop, ergosum: Prop, piyopiyo: Prop, waywayway: Prop, Lorem: Prop, Ipsum: Prop, Sit: Prop, Amet: Prop, Hogehoge: Prop, Piyopiyo: Prop): For(lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo): Prop {
+    ind<foo, @bar: baz, @ipsum: dolor, @sit: amet, @cogito: ergosum, @hogehoge: piyopiyo, @ponponpon: waywayway> @Foo Boo[lorem: Lorem, ipsum: Ipsum, sit: Sit, amet: Amet, hogehoge: Hogehoge, piyopiyo: Piyopiyo]: Prop {}
+};
+
+// Vcon def demos
+
+def vconDefDemo = func vconDef/basic(A: Prop, Tender: Prop): Prop {
+    ind @Foo: Prop { @foo(a: A) @bar(tender: Tender) @car }
+};
+
+def vconDefDemo = func vconDef/shortParams/shortSelectors(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz): For(s0: Foo, @bar s1: Baz): Prop {
+    ind @Foo[s0: Foo, @bar s1: Baz]: Prop { @foo(a: A, b: B)[foo, @bar: baz] }
+};
+
+def vconDefDemo = func vconDef/shortParams/longSelectors(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): For(s0: Foo, @bar s1: Baz, @ipsum s2: Dolor, @sit s3: Amet, @cogito s4: Ergosum, @hogehoge s5: Piyopiyo, @ponponpon s6: Waywayway): Prop {
+    ind @Foo[s0: Foo, @bar s1: Baz, @ipsum s2: Dolor, @sit s3: Amet, @cogito s4: Ergosum, @hogehoge s5: Piyopiyo, @ponponpon s6: Waywayway]: Prop { @foo(a: A, b: B)[foo, @bar: baz, @ipsum: dolor, @sit: amet, @cogito: ergosum, @hogehoge: piyopiyo, @ponponpon: waywayway] }
+};
+
+def vconDefDemo = func vconDef/longParams/shortSelectors(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): For(s0: Foo, @bar s1: Baz): Prop {
+    ind @Foo[s0: Foo, @bar s1: Baz]: Prop { @foo(a: A, b: B, myBaz: Baz, myDolor: Dolor, myOtherDolor: Dolor, myAmet: Amet, myErgosum: Ergosum, myPiyopiyo: Piyopiyo, greenWaywayway: Waywayway)[foo, @bar: myBaz] }
+};
+
+def vconDefDemo = func vconDef/longParams/longSelectors(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): For(s0: Foo, @bar s1: Baz, @ipsum s2: Dolor, @sit s3: Amet, @cogito s4: Ergosum, @hogehoge s5: Piyopiyo, @ponponpon s6: Waywayway): Prop {
+    ind @Foo[s0: Foo, @bar s1: Baz, @ipsum s2: Dolor, @sit s3: Amet, @cogito s4: Ergosum, @hogehoge s5: Piyopiyo, @ponponpon s6: Waywayway]: Prop { @foo(a: A, b: B, myBaz: Baz, myDolor: Dolor, myOtherDolor: Dolor, myAmet: Amet, myErgosum: Ergosum, myPiyopiyo: Piyopiyo, greenWaywayway: Waywayway)[foo, @bar: myBaz, @ipsum: dolor, @sit: myAmet, @cogito: ergosum, @hogehoge: piyopiyo, @ponponpon: waywayway] }
+};
+
+// Vcon demos
+
+def vconDemo = vcon(0, @foo, ind @Foo: Prop { @foo(_: Foo) });
+
+// For demos
+
+def forDemo = For: Prop;
+
+def forDemo = For(A: Prop, B: Prop): Prop;
+
+def forDemo = For(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): Prop;
+
+def forDemo = For(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway):
+    For(A: Prop, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): Prop;
+
+// Func demos
+
+def funcDemo = func func_/zeroArgs: Prop1 {
+    Set
+};
+
+def funcDemo = func func_/basic(@A: Prop, dec a: A): A {
+    a
+};
+
+def funcDemo = func func_/longParams(@A: Prop, dec a: A, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): A {
+    a
+};
+
+def funcDemo = func func_/longParams(@A: Prop, dec a: A, B: Prop, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): For(C: Prop, b: A, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): A {
+    func longParams(C: Prop, b: A, Tender: Prop, Foo: Prop, foo: Foo, Baz: Prop, baz: Baz, Dolor: Prop, dolor: Dolor, Amet: Prop, amet: Amet, Ergosum: Prop, ergosum: Ergosum, Piyopiyo: Prop, piyopiyo: Piyopiyo, Waywayway: Prop, waywayway: Waywayway): A {
+        b
+    }
+};
+
+// Match demos
+
+def matchDemo = func match_/empty(false: ind @False: Prop {}, A: Prop): A {
+    match false return { A }
+};
+
+def matchDemo = func match_/twoCases(b: ind @Bool: Set { @false @true }, A: Prop, a: A): A {
+    match b return { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/multilineMatchee(b: ind @Bool: Set { @false @true }, A: Prop, a: A): A {
+    match vcon(0, @false, ind @AltBool: Prop { @false @true }) return { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/outputTypeMatcheeParam(b: ind @Bool: Set { @false @true }, A: Prop, a: A): A {
+    match vcon(0, @false, ind @AltBool: Prop { @false @true }) return(unused) { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/shortOutputTypeSelectorFieldReads(S: Prop, s: S, b: ind @Bool[@k0 _: S, @k1 _: S]: Set { @false[@k0: s, @k1: s] @true[@k0: s, @k1: s] }(@k0: s, @k1: s), A: Prop, a: A): A {
+    match b return([@k0, @k1 myK1]) { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/shortOutputTypeSelectorFieldReads/outputTypeMatcheeParam(S: Prop, s: S, b: ind @Bool[@k0 _: S, @k1 _: S]: Set { @false[@k0: s, @k1: s] @true[@k0: s, @k1: s] }(@k0: s, @k1: s), A: Prop, a: A): A {
+    match b return([@k0, @k1 myK1], unused) { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/longOutputTypeSelectorFieldReads(S: Prop, s: S, b: ind @Bool[@k0 _: S, @k1 _: S]: Set { @false[@k0: s, @k1: s] @true[@k0: s, @k1: s] }(@k0: s, @k1: s), A: Prop, a: A): A {
+    match b return([@k0 reallyReallyReallyReallyReallyReallyReallyLongName0, @k1 reallyReallyReallyReallyReallyReallyReallyLongName1]) { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/longOutputTypeSelectorFieldReads/outputTypeMatcheeParam(S: Prop, s: S, b: ind @Bool[@k0 _: S, @k1 _: S]: Set { @false[@k0: s, @k1: s] @true[@k0: s, @k1: s] }(@k0: s, @k1: s), A: Prop, a: A): A {
+    match b return([@k0 reallyReallyReallyReallyReallyReallyReallyLongName0, @k1 reallyReallyReallyReallyReallyReallyReallyLongName1], unused) { A } case @false { a } case @true { a }
+};
+
+def matchDemo = func match_/shortCaseFieldReads(S: Prop, s: S, b: ind @Bool: Set { @false(@with j0: S, @and j1: S) @true }, A: Prop, a: A): A {
+    match b return { A } case @false(@with q0, @and q1) { a } case @true { a }
+};
+
+def matchDemo = func match_/longCaseFieldReads(S: Prop, s: S, b: ind @Bool: Set { @false(@with j0: S, @and j1: S) @true }, A: Prop, a: A): A {
+    match b return { A } case @false(@with reallyReallyReallyReallyReallyReallyReallyLongName0, @and reallyReallyReallyReallyReallyReallyReallyLongName1) { a } case @true { a }
+};
+
+// Call demos
+
+def callDemo = func call/zeroArgs(T0: Prop): Prop {
+    T0()
+};
+
+def callDemo = func call/oneArg(T1: For(_: Prop): Prop): Prop {
+    T1(ind @True: Prop { @unit })
+};
+
+def callDemo = func call/twoArgs(T2: For(_: Prop, _: Prop): Prop): Prop {
+    def True = ind @True: Prop { @unit };
+    T2(True, True)
+};
+
+// Stub demos
+
+def stubDemo = stub(ind @False: Prop {});
+
+def stubDemo = stub(ind @True: Prop { @unit });
+
+// Dummy term
+
+ind @DummyTermSinceEveryLetTermMustHaveANextSubterm: Prop {}

@@ -1,0 +1,3873 @@
+---
+source: misa_v3/src/common_syntax/lex.rs
+expression: source.lex(test_file_id()).unwrap()
+---
+[
+    DefKw(
+        token::DefKw(at: testFile.octo:(1,1,[0] to 1,4,[3])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(1,5,[4] to 1,8,[7]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(1,9,[8] to 1,10,[9])),
+    ),
+    IndKw(
+        token::IndKw(at: testFile.octo:(1,11,[10] to 1,14,[13])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(1,15,[14] to 1,16,[15])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(1,16,[15] to 1,19,[18]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(1,19,[18] to 1,20,[19])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(1,21,[20] to 1,24,[23]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(1,25,[24] to 1,26,[25])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(2,5,[30] to 2,6,[31])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(2,6,[31] to 2,10,[35]),
+        },
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(3,5,[40] to 3,6,[41])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(3,6,[41] to 3,10,[45]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(3,10,[45] to 3,11,[46])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(3,11,[46] to 3,12,[47])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: pred,
+            span: testFile.octo:(3,12,[47] to 3,16,[51]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(3,16,[51] to 3,17,[52])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(3,18,[53] to 3,21,[56]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(3,21,[56] to 3,22,[57])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(4,1,[58] to 4,2,[59])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(4,2,[59] to 4,3,[60])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(6,1,[62] to 6,4,[65])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(6,5,[66] to 6,9,[70]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(6,10,[71] to 6,11,[72])),
+    ),
+    VconKw(
+        token::VconKw(at: testFile.octo:(6,12,[73] to 6,16,[77])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(6,16,[77] to 6,17,[78])),
+    ),
+    Number(
+        Number {
+            number: 0,
+            span: testFile.octo:(6,17,[78] to 6,18,[79]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(6,18,[79] to 6,19,[80])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(6,20,[81] to 6,21,[82])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(6,21,[82] to 6,25,[86]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(6,25,[86] to 6,26,[87])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(6,27,[88] to 6,30,[91]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(6,30,[91] to 6,31,[92])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(6,31,[92] to 6,32,[93])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(8,1,[95] to 8,4,[98])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(8,5,[99] to 8,9,[103]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(8,10,[104] to 8,11,[105])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(8,12,[106] to 8,16,[110])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(8,17,[111] to 8,21,[115]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(8,21,[115] to 8,22,[116])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: pred,
+            span: testFile.octo:(8,22,[116] to 8,26,[120]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(8,26,[120] to 8,27,[121])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(8,28,[122] to 8,31,[125]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(8,31,[125] to 8,32,[126])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(8,32,[126] to 8,33,[127])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(8,34,[128] to 8,37,[131]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(8,38,[132] to 8,39,[133])),
+    ),
+    VconKw(
+        token::VconKw(at: testFile.octo:(9,5,[138] to 9,9,[142])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(9,9,[142] to 9,10,[143])),
+    ),
+    Number(
+        Number {
+            number: 1,
+            span: testFile.octo:(9,10,[143] to 9,11,[144]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(9,11,[144] to 9,12,[145])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(9,13,[146] to 9,14,[147])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(9,14,[147] to 9,18,[151]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(9,18,[151] to 9,19,[152])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(9,20,[153] to 9,23,[156]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(9,23,[156] to 9,24,[157])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(9,24,[157] to 9,25,[158])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(9,25,[158] to 9,26,[159])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: pred,
+            span: testFile.octo:(9,26,[159] to 9,30,[163]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(9,30,[163] to 9,31,[164])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(10,1,[165] to 10,2,[166])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(10,2,[166] to 10,3,[167])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(12,1,[169] to 12,4,[172])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(12,5,[173] to 12,9,[177]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(12,10,[178] to 12,11,[179])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(12,12,[180] to 12,16,[184])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(12,17,[185] to 12,21,[189]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(12,21,[189] to 12,22,[190])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(12,22,[190] to 12,23,[191]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(12,23,[191] to 12,24,[192])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(12,25,[193] to 12,28,[196]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(12,28,[196] to 12,29,[197])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(12,29,[197] to 12,30,[198])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(12,31,[199] to 12,34,[202]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(12,35,[203] to 12,36,[204])),
+    ),
+    IndKw(
+        token::IndKw(at: testFile.octo:(13,5,[209] to 13,8,[212])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(13,9,[213] to 13,10,[214])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(13,10,[214] to 13,14,[218]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(13,14,[218] to 13,15,[219])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(13,16,[220] to 13,19,[223]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(13,20,[224] to 13,21,[225])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(14,9,[234] to 14,10,[235])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(14,10,[235] to 14,13,[238]),
+        },
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(15,9,[247] to 15,10,[248])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(15,10,[248] to 15,14,[252]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(15,14,[252] to 15,15,[253])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(15,15,[253] to 15,16,[254])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(15,16,[254] to 15,20,[258]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(15,20,[258] to 15,21,[259])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(15,22,[260] to 15,23,[261]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(15,23,[261] to 15,24,[262])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(15,25,[263] to 15,26,[264])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(15,26,[264] to 15,30,[268]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(15,30,[268] to 15,31,[269])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(15,32,[270] to 15,36,[274]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(15,36,[274] to 15,37,[275])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(16,5,[280] to 16,6,[281])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(17,1,[282] to 17,2,[283])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(17,2,[283] to 17,3,[284])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(19,1,[286] to 19,4,[289])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(19,5,[290] to 19,8,[293]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(19,9,[294] to 19,10,[295])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(19,11,[296] to 19,15,[300])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(19,16,[301] to 19,19,[304]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(19,19,[304] to 19,20,[305])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(19,20,[305] to 19,21,[306]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(19,21,[306] to 19,22,[307])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(19,23,[308] to 19,26,[311]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(19,26,[311] to 19,27,[312])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(19,27,[312] to 19,28,[313])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(19,29,[314] to 19,33,[318]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(19,33,[318] to 19,34,[319])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(19,34,[319] to 19,35,[320]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(19,35,[320] to 19,36,[321])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(19,37,[322] to 19,38,[323])),
+    ),
+    VconKw(
+        token::VconKw(at: testFile.octo:(20,5,[328] to 20,9,[332])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(20,9,[332] to 20,10,[333])),
+    ),
+    Number(
+        Number {
+            number: 0,
+            span: testFile.octo:(20,10,[333] to 20,11,[334]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(20,11,[334] to 20,12,[335])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(20,13,[336] to 20,14,[337])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(20,14,[337] to 20,17,[340]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(20,17,[340] to 20,18,[341])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(20,19,[342] to 20,23,[346]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(20,23,[346] to 20,24,[347])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(20,24,[347] to 20,25,[348]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(20,25,[348] to 20,26,[349])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(20,26,[349] to 20,27,[350])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(21,1,[351] to 21,2,[352])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(21,2,[352] to 21,3,[353])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(23,1,[355] to 23,4,[358])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(23,5,[359] to 23,9,[363]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(23,10,[364] to 23,11,[365])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(23,12,[366] to 23,16,[370])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: getCons,
+            span: testFile.octo:(23,17,[371] to 23,24,[378]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(23,24,[378] to 23,25,[379])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(23,25,[379] to 23,26,[380]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(23,26,[380] to 23,27,[381])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(23,28,[382] to 23,31,[385]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(23,31,[385] to 23,32,[386])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(23,32,[386] to 23,33,[387])),
+    ),
+    ForKw(
+        token::ForKw(at: testFile.octo:(23,34,[388] to 23,37,[391])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(23,37,[391] to 23,38,[392])),
+    ),
+    Underscore(
+        token::Underscore(at: testFile.octo:(23,38,[392] to 23,39,[393])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(23,39,[393] to 23,40,[394])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(23,41,[395] to 23,42,[396]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(23,42,[396] to 23,43,[397])),
+    ),
+    Underscore(
+        token::Underscore(at: testFile.octo:(23,44,[398] to 23,45,[399])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(23,45,[399] to 23,46,[400])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(23,47,[401] to 23,51,[405]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(23,51,[405] to 23,52,[406])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(23,52,[406] to 23,53,[407]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(23,53,[407] to 23,54,[408])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(23,54,[408] to 23,55,[409])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(23,55,[409] to 23,56,[410])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(23,57,[411] to 23,61,[415]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(23,61,[415] to 23,62,[416])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(23,62,[416] to 23,63,[417]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(23,63,[417] to 23,64,[418])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(23,65,[419] to 23,66,[420])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(24,5,[425] to 24,9,[429])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(24,10,[430] to 24,14,[434]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(24,14,[434] to 24,15,[435])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(24,15,[435] to 24,19,[439]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(24,19,[439] to 24,20,[440])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(24,21,[441] to 24,22,[442]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(24,22,[442] to 24,23,[443])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(24,24,[444] to 24,28,[448]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(24,28,[448] to 24,29,[449])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(24,30,[450] to 24,34,[454]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(24,34,[454] to 24,35,[455])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(24,35,[455] to 24,36,[456]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(24,36,[456] to 24,37,[457])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(24,37,[457] to 24,38,[458])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(24,38,[458] to 24,39,[459])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(24,40,[460] to 24,44,[464]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(24,44,[464] to 24,45,[465])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(24,45,[465] to 24,46,[466]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(24,46,[466] to 24,47,[467])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(24,48,[468] to 24,49,[469])),
+    ),
+    VconKw(
+        token::VconKw(at: testFile.octo:(25,9,[478] to 25,13,[482])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(25,13,[482] to 25,14,[483])),
+    ),
+    Number(
+        Number {
+            number: 1,
+            span: testFile.octo:(25,14,[483] to 25,15,[484]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(25,15,[484] to 25,16,[485])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(25,17,[486] to 25,18,[487])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(25,18,[487] to 25,22,[491]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(25,22,[491] to 25,23,[492])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(25,24,[493] to 25,28,[497]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(25,28,[497] to 25,29,[498])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(25,29,[498] to 25,30,[499]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(25,30,[499] to 25,31,[500])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(25,31,[500] to 25,32,[501])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(25,32,[501] to 25,33,[502])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(25,33,[502] to 25,34,[503])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(25,34,[503] to 25,38,[507]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(25,38,[507] to 25,39,[508])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(25,40,[509] to 25,41,[510])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(25,41,[510] to 25,45,[514]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(25,45,[514] to 25,46,[515])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(26,5,[520] to 26,6,[521])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(27,1,[522] to 27,2,[523])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(27,2,[523] to 27,3,[524])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(29,1,[526] to 29,4,[529])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natNil,
+            span: testFile.octo:(29,5,[530] to 29,11,[536]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(29,12,[537] to 29,13,[538])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(29,14,[539] to 29,17,[542]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(29,17,[542] to 29,18,[543])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(29,18,[543] to 29,21,[546]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(29,21,[546] to 29,22,[547])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(29,22,[547] to 29,23,[548])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(31,1,[550] to 31,4,[553])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natCons,
+            span: testFile.octo:(31,5,[554] to 31,12,[561]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(31,13,[562] to 31,14,[563])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(31,15,[564] to 31,19,[568]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(31,19,[568] to 31,20,[569])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(31,20,[569] to 31,23,[572]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(31,23,[572] to 31,24,[573])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(31,24,[573] to 31,25,[574])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(33,1,[576] to 33,4,[579])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(33,5,[580] to 33,8,[583]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(33,9,[584] to 33,10,[585])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(33,11,[586] to 33,15,[590])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(33,16,[591] to 33,19,[594]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(33,19,[594] to 33,20,[595])),
+    ),
+    DecKw(
+        token::DecKw(at: testFile.octo:(33,20,[595] to 33,23,[598])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: a,
+            span: testFile.octo:(33,24,[599] to 33,25,[600]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(33,25,[600] to 33,26,[601])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(33,27,[602] to 33,30,[605]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(33,30,[605] to 33,31,[606])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(33,32,[607] to 33,33,[608]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(33,33,[608] to 33,34,[609])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(33,35,[610] to 33,38,[613]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(33,38,[613] to 33,39,[614])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(33,39,[614] to 33,40,[615])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(33,41,[616] to 33,44,[619]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(33,45,[620] to 33,46,[621])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(34,5,[626] to 34,10,[631])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: a,
+            span: testFile.octo:(34,11,[632] to 34,12,[633]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(35,5,[638] to 35,11,[644])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(35,12,[645] to 35,13,[646])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(36,9,[655] to 36,12,[658]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(37,5,[663] to 37,6,[664])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(37,7,[665] to 37,11,[669])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(37,12,[670] to 37,13,[671])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(37,13,[671] to 37,17,[675]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(37,18,[676] to 37,19,[677])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(38,9,[686] to 38,10,[687]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(39,5,[692] to 39,6,[693])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(39,7,[694] to 39,11,[698])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(39,12,[699] to 39,13,[700])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(39,13,[700] to 39,17,[704]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(39,17,[704] to 39,18,[705])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(39,18,[705] to 39,19,[706])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: pred,
+            span: testFile.octo:(39,19,[706] to 39,23,[710]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: aPred,
+            span: testFile.octo:(39,24,[711] to 39,29,[716]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(39,29,[716] to 39,30,[717])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(39,31,[718] to 39,32,[719])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(40,9,[728] to 40,13,[732]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(40,13,[732] to 40,14,[733])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(40,14,[733] to 40,17,[736]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(40,17,[736] to 40,18,[737])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: aPred,
+            span: testFile.octo:(40,18,[737] to 40,23,[742]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(40,23,[742] to 40,24,[743])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(40,25,[744] to 40,26,[745]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(40,26,[745] to 40,27,[746])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(40,27,[746] to 40,28,[747])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(41,5,[752] to 41,6,[753])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(42,1,[754] to 42,2,[755])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(42,2,[755] to 42,3,[756])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(44,1,[758] to 44,4,[761])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: addUsingDeb,
+            span: testFile.octo:(44,5,[762] to 44,16,[773]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(44,17,[774] to 44,18,[775])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(44,19,[776] to 44,23,[780])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(44,23,[780] to 44,24,[781])),
+    ),
+    DecKw(
+        token::DecKw(at: testFile.octo:(44,24,[781] to 44,27,[784])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: a,
+            span: testFile.octo:(44,28,[785] to 44,29,[786]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(44,29,[786] to 44,30,[787])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(44,31,[788] to 44,34,[791]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(44,34,[791] to 44,35,[792])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(44,36,[793] to 44,37,[794]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(44,37,[794] to 44,38,[795])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(44,39,[796] to 44,42,[799]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(44,42,[799] to 44,43,[800])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(44,43,[800] to 44,44,[801])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(44,45,[802] to 44,48,[805]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(44,49,[806] to 44,50,[807])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(45,5,[812] to 45,10,[817])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: a,
+            span: testFile.octo:(45,11,[818] to 45,12,[819]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(46,5,[824] to 46,11,[830])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(46,12,[831] to 46,13,[832])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(47,9,[841] to 47,12,[844]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(48,5,[849] to 48,6,[850])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(48,7,[851] to 48,11,[855])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(48,12,[856] to 48,13,[857])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(48,13,[857] to 48,17,[861]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(48,18,[862] to 48,19,[863])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(49,9,[872] to 49,10,[873]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(50,5,[878] to 50,6,[879])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(50,7,[880] to 50,11,[884])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(50,12,[885] to 50,13,[886])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(50,13,[886] to 50,17,[890]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(50,17,[890] to 50,18,[891])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(50,18,[891] to 50,19,[892])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: pred,
+            span: testFile.octo:(50,19,[892] to 50,23,[896]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: aPred,
+            span: testFile.octo:(50,24,[897] to 50,29,[902]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(50,29,[902] to 50,30,[903])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(50,31,[904] to 50,32,[905])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(51,9,[914] to 51,13,[918]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(51,13,[918] to 51,14,[919])),
+    ),
+    UnnamedDeb(
+        UnnamedDeb {
+            deb: $$1,
+            span: testFile.octo:(51,14,[919] to 51,17,[922]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(51,17,[922] to 51,18,[923])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: aPred,
+            span: testFile.octo:(51,18,[923] to 51,23,[928]),
+        },
+    ),
+    ToBeNamedDeb(
+        ToBeNamedDeb {
+            deb: $$0,
+            span: testFile.octo:(51,23,[928] to 51,25,[930]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(51,25,[930] to 51,26,[931])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: b,
+            span: testFile.octo:(51,27,[932] to 51,28,[933]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(51,28,[933] to 51,29,[934])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(51,29,[934] to 51,30,[935])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(52,5,[940] to 52,6,[941])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(53,1,[942] to 53,2,[943])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(53,2,[943] to 53,3,[944])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(55,1,[946] to 55,4,[949])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sum,
+            span: testFile.octo:(55,5,[950] to 55,8,[953]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(55,9,[954] to 55,10,[955])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(55,11,[956] to 55,15,[960])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sum,
+            span: testFile.octo:(55,16,[961] to 55,19,[964]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(55,19,[964] to 55,20,[965])),
+    ),
+    DecKw(
+        token::DecKw(at: testFile.octo:(55,20,[965] to 55,23,[968])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(55,24,[969] to 55,25,[970]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(55,25,[970] to 55,26,[971])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(55,27,[972] to 55,31,[976]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(55,31,[976] to 55,32,[977])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(55,32,[977] to 55,35,[980]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(55,35,[980] to 55,36,[981])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(55,36,[981] to 55,37,[982])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(55,37,[982] to 55,38,[983])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(55,39,[984] to 55,42,[987]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(55,43,[988] to 55,44,[989])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(56,5,[994] to 56,10,[999])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(56,11,[1000] to 56,12,[1001]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(57,5,[1006] to 57,11,[1012])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(57,12,[1013] to 57,13,[1014])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(58,9,[1023] to 58,12,[1026]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(59,5,[1031] to 59,6,[1032])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(59,7,[1033] to 59,11,[1037])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(59,12,[1038] to 59,13,[1039])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(59,13,[1039] to 59,16,[1042]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(59,17,[1043] to 59,18,[1044])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(60,9,[1053] to 60,13,[1057]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(61,5,[1062] to 61,6,[1063])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(61,7,[1064] to 61,11,[1068])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(61,12,[1069] to 61,13,[1070])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(61,13,[1070] to 61,17,[1074]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(61,17,[1074] to 61,18,[1075])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(61,18,[1075] to 61,19,[1076])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(61,19,[1076] to 61,23,[1080]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xHead,
+            span: testFile.octo:(61,24,[1081] to 61,29,[1086]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(61,29,[1086] to 61,30,[1087])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(61,31,[1088] to 61,32,[1089])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(61,32,[1089] to 61,36,[1093]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xTail,
+            span: testFile.octo:(61,37,[1094] to 61,42,[1099]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(61,42,[1099] to 61,43,[1100])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(61,44,[1101] to 61,45,[1102])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(62,9,[1111] to 62,12,[1114]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(62,12,[1114] to 62,13,[1115])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xHead,
+            span: testFile.octo:(62,13,[1115] to 62,18,[1120]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(62,18,[1120] to 62,19,[1121])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sum,
+            span: testFile.octo:(62,20,[1122] to 62,23,[1125]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(62,23,[1125] to 62,24,[1126])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xTail,
+            span: testFile.octo:(62,24,[1126] to 62,29,[1131]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(62,29,[1131] to 62,30,[1132])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(62,30,[1132] to 62,31,[1133])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(63,5,[1138] to 63,6,[1139])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(64,1,[1140] to 64,2,[1141])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(64,2,[1141] to 64,3,[1142])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(66,1,[1144] to 66,4,[1147])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(66,5,[1148] to 66,11,[1154]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(66,12,[1155] to 66,13,[1156])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(66,14,[1157] to 66,18,[1161])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(66,19,[1162] to 66,25,[1168]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(66,25,[1168] to 66,26,[1169])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(66,26,[1169] to 66,27,[1170]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,27,[1170] to 66,28,[1171])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(66,29,[1172] to 66,32,[1175]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(66,32,[1175] to 66,33,[1176])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(66,34,[1177] to 66,35,[1178]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,35,[1178] to 66,36,[1179])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(66,37,[1180] to 66,40,[1183]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(66,40,[1183] to 66,41,[1184])),
+    ),
+    DecKw(
+        token::DecKw(at: testFile.octo:(66,42,[1185] to 66,45,[1188])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: list,
+            span: testFile.octo:(66,46,[1189] to 66,50,[1193]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,50,[1193] to 66,51,[1194])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(66,52,[1195] to 66,56,[1199]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(66,56,[1199] to 66,57,[1200])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(66,57,[1200] to 66,58,[1201]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(66,58,[1201] to 66,59,[1202])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(66,59,[1202] to 66,60,[1203])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(66,61,[1204] to 66,72,[1215]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,72,[1215] to 66,73,[1216])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(66,74,[1217] to 66,75,[1218]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(66,75,[1218] to 66,76,[1219])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(66,77,[1220] to 66,78,[1221]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,78,[1221] to 66,79,[1222])),
+    ),
+    ForKw(
+        token::ForKw(at: testFile.octo:(66,80,[1223] to 66,83,[1226])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(66,83,[1226] to 66,84,[1227])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: element,
+            span: testFile.octo:(66,84,[1227] to 66,91,[1234]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,91,[1234] to 66,92,[1235])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(66,93,[1236] to 66,94,[1237]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(66,94,[1237] to 66,95,[1238])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(66,96,[1239] to 66,107,[1250]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,107,[1250] to 66,108,[1251])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(66,109,[1252] to 66,110,[1253]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(66,110,[1253] to 66,111,[1254])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,111,[1254] to 66,112,[1255])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(66,113,[1256] to 66,114,[1257]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(66,114,[1257] to 66,115,[1258])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(66,115,[1258] to 66,116,[1259])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(66,117,[1260] to 66,118,[1261]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(66,119,[1262] to 66,120,[1263])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(67,5,[1268] to 67,10,[1273])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: list,
+            span: testFile.octo:(67,11,[1274] to 67,15,[1278]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(68,5,[1283] to 68,11,[1289])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(68,12,[1290] to 68,13,[1291])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(69,9,[1300] to 69,10,[1301]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(70,5,[1306] to 70,6,[1307])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(70,7,[1308] to 70,11,[1312])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(70,12,[1313] to 70,13,[1314])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(70,13,[1314] to 70,16,[1317]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(70,17,[1318] to 70,18,[1319])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(71,9,[1328] to 71,20,[1339]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(72,5,[1344] to 72,6,[1345])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(72,7,[1346] to 72,11,[1350])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(72,12,[1351] to 72,13,[1352])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(72,13,[1352] to 72,17,[1356]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(72,17,[1356] to 72,18,[1357])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(72,18,[1357] to 72,19,[1358])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(72,19,[1358] to 72,23,[1362]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: lHead,
+            span: testFile.octo:(72,24,[1363] to 72,29,[1368]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(72,29,[1368] to 72,30,[1369])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(72,31,[1370] to 72,32,[1371])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(72,32,[1371] to 72,36,[1375]),
+        },
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: lTail,
+            span: testFile.octo:(72,37,[1376] to 72,42,[1381]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(72,42,[1381] to 72,43,[1382])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(72,44,[1383] to 72,45,[1384])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(73,9,[1393] to 73,15,[1399]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(73,15,[1399] to 73,16,[1400])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(73,16,[1400] to 73,17,[1401]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(73,17,[1401] to 73,18,[1402])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(73,19,[1403] to 73,20,[1404]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(73,20,[1404] to 73,21,[1405])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: lTail,
+            span: testFile.octo:(73,22,[1406] to 73,27,[1411]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(73,27,[1411] to 73,28,[1412])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(73,29,[1413] to 73,30,[1414]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(73,30,[1414] to 73,31,[1415])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: lHead,
+            span: testFile.octo:(73,31,[1415] to 73,36,[1420]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(73,36,[1420] to 73,37,[1421])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(73,38,[1422] to 73,49,[1433]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(73,49,[1433] to 73,50,[1434])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(73,50,[1434] to 73,51,[1435])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(73,52,[1436] to 73,53,[1437]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(73,53,[1437] to 73,54,[1438])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(74,5,[1443] to 74,6,[1444])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(75,1,[1445] to 75,2,[1446])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(75,2,[1446] to 75,3,[1447])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(77,1,[1449] to 77,4,[1452])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduceUsingDebs,
+            span: testFile.octo:(77,5,[1453] to 77,20,[1468]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(77,21,[1469] to 77,22,[1470])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(77,23,[1471] to 77,27,[1475])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(77,28,[1476] to 77,34,[1482]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(77,34,[1482] to 77,35,[1483])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(77,35,[1483] to 77,36,[1484]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,36,[1484] to 77,37,[1485])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(77,38,[1486] to 77,41,[1489]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(77,41,[1489] to 77,42,[1490])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(77,43,[1491] to 77,44,[1492]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,44,[1492] to 77,45,[1493])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(77,46,[1494] to 77,49,[1497]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(77,49,[1497] to 77,50,[1498])),
+    ),
+    DecKw(
+        token::DecKw(at: testFile.octo:(77,51,[1499] to 77,54,[1502])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: list,
+            span: testFile.octo:(77,55,[1503] to 77,59,[1507]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,59,[1507] to 77,60,[1508])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(77,61,[1509] to 77,65,[1513]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(77,65,[1513] to 77,66,[1514])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(77,66,[1514] to 77,67,[1515]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(77,67,[1515] to 77,68,[1516])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(77,68,[1516] to 77,69,[1517])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(77,70,[1518] to 77,81,[1529]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,81,[1529] to 77,82,[1530])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(77,83,[1531] to 77,84,[1532]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(77,84,[1532] to 77,85,[1533])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(77,86,[1534] to 77,87,[1535]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,87,[1535] to 77,88,[1536])),
+    ),
+    ForKw(
+        token::ForKw(at: testFile.octo:(77,89,[1537] to 77,92,[1540])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(77,92,[1540] to 77,93,[1541])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: element,
+            span: testFile.octo:(77,93,[1541] to 77,100,[1548]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,100,[1548] to 77,101,[1549])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(77,102,[1550] to 77,103,[1551]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(77,103,[1551] to 77,104,[1552])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(77,105,[1553] to 77,116,[1564]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,116,[1564] to 77,117,[1565])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(77,118,[1566] to 77,119,[1567]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(77,119,[1567] to 77,120,[1568])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,120,[1568] to 77,121,[1569])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(77,122,[1570] to 77,123,[1571]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(77,123,[1571] to 77,124,[1572])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(77,124,[1572] to 77,125,[1573])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(77,126,[1574] to 77,127,[1575]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(77,128,[1576] to 77,129,[1577])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(78,5,[1582] to 78,10,[1587])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: list,
+            span: testFile.octo:(78,11,[1588] to 78,15,[1592]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(79,5,[1597] to 79,11,[1603])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(79,12,[1604] to 79,13,[1605])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(80,9,[1614] to 80,10,[1615]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(81,5,[1620] to 81,6,[1621])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(81,7,[1622] to 81,11,[1626])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(81,12,[1627] to 81,13,[1628])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: nil,
+            span: testFile.octo:(81,13,[1628] to 81,16,[1631]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(81,17,[1632] to 81,18,[1633])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(82,9,[1642] to 82,20,[1653]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(83,5,[1658] to 83,6,[1659])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(83,7,[1660] to 83,11,[1664])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(83,12,[1665] to 83,13,[1666])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: cons,
+            span: testFile.octo:(83,13,[1666] to 83,17,[1670]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(83,17,[1670] to 83,18,[1671])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(83,18,[1671] to 83,19,[1672])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(83,19,[1672] to 83,23,[1676]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(83,23,[1676] to 83,24,[1677])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(83,25,[1678] to 83,26,[1679])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: tail,
+            span: testFile.octo:(83,26,[1679] to 83,30,[1683]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(83,30,[1683] to 83,31,[1684])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(83,32,[1685] to 83,33,[1686])),
+    ),
+    UnnamedDeb(
+        UnnamedDeb {
+            deb: $$2,
+            span: testFile.octo:(84,9,[1695] to 84,12,[1698]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(84,12,[1698] to 84,13,[1699])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(84,13,[1699] to 84,14,[1700]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(84,14,[1700] to 84,15,[1701])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: U,
+            span: testFile.octo:(84,16,[1702] to 84,17,[1703]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(84,17,[1703] to 84,18,[1704])),
+    ),
+    UnnamedDeb(
+        UnnamedDeb {
+            deb: $$0,
+            span: testFile.octo:(84,19,[1705] to 84,22,[1708]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(84,22,[1708] to 84,23,[1709])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(84,24,[1710] to 84,25,[1711]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(84,25,[1711] to 84,26,[1712])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: head,
+            span: testFile.octo:(84,26,[1712] to 84,30,[1716]),
+        },
+    ),
+    ToBeNamedDeb(
+        ToBeNamedDeb {
+            deb: $$1,
+            span: testFile.octo:(84,30,[1716] to 84,32,[1718]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(84,32,[1718] to 84,33,[1719])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: accumulator,
+            span: testFile.octo:(84,34,[1720] to 84,45,[1731]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(84,45,[1731] to 84,46,[1732])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(84,46,[1732] to 84,47,[1733])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: f,
+            span: testFile.octo:(84,48,[1734] to 84,49,[1735]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(84,49,[1735] to 84,50,[1736])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(85,5,[1741] to 85,6,[1742])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(86,1,[1743] to 86,2,[1744])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(86,2,[1744] to 86,3,[1745])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(88,1,[1747] to 88,4,[1750])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sumUsingReduce,
+            span: testFile.octo:(88,5,[1751] to 88,19,[1765]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(88,20,[1766] to 88,21,[1767])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(88,22,[1768] to 88,26,[1772])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sumUsingReduce,
+            span: testFile.octo:(88,27,[1773] to 88,41,[1787]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(88,41,[1787] to 88,42,[1788])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(88,42,[1788] to 88,43,[1789]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(88,43,[1789] to 88,44,[1790])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(88,45,[1791] to 88,49,[1795]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(88,49,[1795] to 88,50,[1796])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(88,50,[1796] to 88,53,[1799]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(88,53,[1799] to 88,54,[1800])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(88,54,[1800] to 88,55,[1801])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(88,55,[1801] to 88,56,[1802])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(88,57,[1803] to 88,60,[1806]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(88,61,[1807] to 88,62,[1808])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(89,5,[1813] to 89,11,[1819]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(89,11,[1819] to 89,12,[1820])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(89,12,[1820] to 89,15,[1823]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(89,15,[1823] to 89,16,[1824])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(89,17,[1825] to 89,20,[1828]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(89,20,[1828] to 89,21,[1829])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(89,22,[1830] to 89,23,[1831]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(89,23,[1831] to 89,24,[1832])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(89,25,[1833] to 89,29,[1837]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(89,29,[1837] to 89,30,[1838])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(89,31,[1839] to 89,34,[1842]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(89,34,[1842] to 89,35,[1843])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(90,1,[1844] to 90,2,[1845])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(90,2,[1845] to 90,3,[1846])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(92,1,[1848] to 92,4,[1851])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n1,
+            span: testFile.octo:(92,5,[1852] to 92,7,[1854]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(92,8,[1855] to 92,9,[1856])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(92,10,[1857] to 92,14,[1861]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(92,14,[1861] to 92,15,[1862])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: zero,
+            span: testFile.octo:(92,15,[1862] to 92,19,[1866]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(92,19,[1866] to 92,20,[1867])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(92,20,[1867] to 92,21,[1868])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(94,1,[1870] to 94,4,[1873])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(94,5,[1874] to 94,7,[1876]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(94,8,[1877] to 94,9,[1878])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: succ,
+            span: testFile.octo:(94,10,[1879] to 94,14,[1883]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(94,14,[1883] to 94,15,[1884])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n1,
+            span: testFile.octo:(94,15,[1884] to 94,17,[1886]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(94,17,[1886] to 94,18,[1887])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(94,18,[1887] to 94,19,[1888])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(96,1,[1890] to 96,4,[1893])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n4,
+            span: testFile.octo:(96,5,[1894] to 96,7,[1896]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(96,8,[1897] to 96,9,[1898])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(96,10,[1899] to 96,13,[1902]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(96,13,[1902] to 96,14,[1903])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(96,14,[1903] to 96,16,[1905]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(96,16,[1905] to 96,17,[1906])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(96,18,[1907] to 96,20,[1909]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(96,20,[1909] to 96,21,[1910])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(96,21,[1910] to 96,22,[1911])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(98,1,[1913] to 98,4,[1916])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n8,
+            span: testFile.octo:(98,5,[1917] to 98,7,[1919]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(98,8,[1920] to 98,9,[1921])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: add,
+            span: testFile.octo:(98,10,[1922] to 98,13,[1925]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(98,13,[1925] to 98,14,[1926])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n4,
+            span: testFile.octo:(98,14,[1926] to 98,16,[1928]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(98,16,[1928] to 98,17,[1929])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n4,
+            span: testFile.octo:(98,18,[1930] to 98,20,[1932]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(98,20,[1932] to 98,21,[1933])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(98,21,[1933] to 98,22,[1934])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(100,1,[1936] to 100,4,[1939])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x1,
+            span: testFile.octo:(100,5,[1940] to 100,7,[1942]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(100,8,[1943] to 100,9,[1944])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natCons,
+            span: testFile.octo:(100,10,[1945] to 100,17,[1952]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(100,17,[1952] to 100,18,[1953])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n1,
+            span: testFile.octo:(100,18,[1953] to 100,20,[1955]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(100,20,[1955] to 100,21,[1956])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natNil,
+            span: testFile.octo:(100,22,[1957] to 100,28,[1963]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(100,28,[1963] to 100,29,[1964])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(100,29,[1964] to 100,30,[1965])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(102,1,[1967] to 102,4,[1970])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x21,
+            span: testFile.octo:(102,5,[1971] to 102,8,[1974]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(102,9,[1975] to 102,10,[1976])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natCons,
+            span: testFile.octo:(102,11,[1977] to 102,18,[1984]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(102,18,[1984] to 102,19,[1985])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(102,19,[1985] to 102,21,[1987]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(102,21,[1987] to 102,22,[1988])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x1,
+            span: testFile.octo:(102,23,[1989] to 102,25,[1991]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(102,25,[1991] to 102,26,[1992])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(102,26,[1992] to 102,27,[1993])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(104,1,[1995] to 104,4,[1998])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x421,
+            span: testFile.octo:(104,5,[1999] to 104,9,[2003]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(104,10,[2004] to 104,11,[2005])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natCons,
+            span: testFile.octo:(104,12,[2006] to 104,19,[2013]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(104,19,[2013] to 104,20,[2014])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n4,
+            span: testFile.octo:(104,20,[2014] to 104,22,[2016]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(104,22,[2016] to 104,23,[2017])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x21,
+            span: testFile.octo:(104,24,[2018] to 104,27,[2021]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(104,27,[2021] to 104,28,[2022])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(104,28,[2022] to 104,29,[2023])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(106,1,[2025] to 106,4,[2028])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x8421,
+            span: testFile.octo:(106,5,[2029] to 106,10,[2034]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(106,11,[2035] to 106,12,[2036])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: natCons,
+            span: testFile.octo:(106,13,[2037] to 106,20,[2044]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(106,20,[2044] to 106,21,[2045])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n8,
+            span: testFile.octo:(106,21,[2045] to 106,23,[2047]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(106,23,[2047] to 106,24,[2048])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x421,
+            span: testFile.octo:(106,25,[2049] to 106,29,[2053]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(106,29,[2053] to 106,30,[2054])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(106,30,[2054] to 106,31,[2055])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(108,1,[2057] to 108,4,[2060])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: part1Deliverable,
+            span: testFile.octo:(108,5,[2061] to 108,21,[2077]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(108,22,[2078] to 108,23,[2079])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: sum,
+            span: testFile.octo:(108,24,[2080] to 108,27,[2083]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(108,27,[2083] to 108,28,[2084])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x8421,
+            span: testFile.octo:(108,28,[2084] to 108,33,[2089]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(108,33,[2089] to 108,34,[2090])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(108,34,[2090] to 108,35,[2091])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(110,1,[2093] to 110,4,[2096])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: implementMeLater,
+            span: testFile.octo:(110,5,[2097] to 110,21,[2113]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(110,22,[2114] to 110,23,[2115])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(110,24,[2116] to 110,28,[2120])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(110,28,[2120] to 110,29,[2121])),
+    ),
+    Universe(
+        Universe {
+            universe: Prop,
+            span: testFile.octo:(110,29,[2121] to 110,33,[2125]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(110,33,[2125] to 110,34,[2126])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(110,34,[2126] to 110,35,[2127])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(112,1,[2129] to 112,4,[2132])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: partialImplementation,
+            span: testFile.octo:(112,5,[2133] to 112,26,[2154]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(112,27,[2155] to 112,28,[2156])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reduce,
+            span: testFile.octo:(112,29,[2157] to 112,35,[2163]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(112,35,[2163] to 112,36,[2164])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(113,5,[2169] to 113,9,[2173])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(113,9,[2173] to 113,10,[2174])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(113,10,[2174] to 113,13,[2177]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(113,13,[2177] to 113,14,[2178])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(113,14,[2178] to 113,15,[2179])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(114,5,[2184] to 114,9,[2188])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(114,9,[2188] to 114,10,[2189])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(114,10,[2189] to 114,13,[2192]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(114,13,[2192] to 114,14,[2193])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(114,14,[2193] to 114,15,[2194])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(115,5,[2199] to 115,9,[2203])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(115,9,[2203] to 115,10,[2204])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: List,
+            span: testFile.octo:(115,10,[2204] to 115,14,[2208]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(115,14,[2208] to 115,15,[2209])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(115,15,[2209] to 115,19,[2213])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(115,19,[2213] to 115,20,[2214])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(115,20,[2214] to 115,23,[2217]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(115,23,[2217] to 115,24,[2218])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(115,24,[2218] to 115,25,[2219])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(115,25,[2219] to 115,26,[2220])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(115,26,[2220] to 115,27,[2221])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(116,5,[2226] to 116,9,[2230])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(116,9,[2230] to 116,10,[2231])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(116,10,[2231] to 116,14,[2235])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(116,14,[2235] to 116,15,[2236])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(116,15,[2236] to 116,18,[2239]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(116,18,[2239] to 116,19,[2240])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(116,19,[2240] to 116,20,[2241])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(116,20,[2241] to 116,21,[2242])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(117,5,[2247] to 117,9,[2251])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: merge,
+            span: testFile.octo:(117,10,[2252] to 117,15,[2257]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(117,15,[2257] to 117,16,[2258])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: left,
+            span: testFile.octo:(117,16,[2258] to 117,20,[2262]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(117,20,[2262] to 117,21,[2263])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(117,22,[2264] to 117,26,[2268])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(117,26,[2268] to 117,27,[2269])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(117,27,[2269] to 117,30,[2272]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(117,30,[2272] to 117,31,[2273])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(117,31,[2273] to 117,32,[2274])),
+    ),
+    Underscore(
+        token::Underscore(at: testFile.octo:(117,33,[2275] to 117,34,[2276])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(117,34,[2276] to 117,35,[2277])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(117,36,[2278] to 117,40,[2282])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(117,40,[2282] to 117,41,[2283])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(117,41,[2283] to 117,44,[2286]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(117,44,[2286] to 117,45,[2287])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(117,45,[2287] to 117,46,[2288])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(117,46,[2288] to 117,47,[2289])),
+    ),
+    StubKw(
+        token::StubKw(at: testFile.octo:(117,48,[2290] to 117,52,[2294])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(117,52,[2294] to 117,53,[2295])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(117,53,[2295] to 117,56,[2298]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(117,56,[2298] to 117,57,[2299])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(117,58,[2300] to 117,59,[2301])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: left,
+            span: testFile.octo:(118,9,[2310] to 118,13,[2314]),
+        },
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(119,5,[2319] to 119,6,[2320])),
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(119,6,[2320] to 119,7,[2321])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(120,1,[2322] to 120,2,[2323])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(120,2,[2323] to 120,3,[2324])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(122,1,[2326] to 122,4,[2329])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(122,5,[2330] to 122,11,[2336]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(122,12,[2337] to 122,13,[2338])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(122,14,[2339] to 122,18,[2343])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(122,18,[2343] to 122,19,[2344])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(122,19,[2344] to 122,20,[2345]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(122,20,[2345] to 122,21,[2346])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(122,22,[2347] to 122,25,[2350]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(122,25,[2350] to 122,26,[2351])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: left,
+            span: testFile.octo:(122,27,[2352] to 122,31,[2356]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(122,31,[2356] to 122,32,[2357])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(122,33,[2358] to 122,34,[2359]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(122,34,[2359] to 122,35,[2360])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(122,35,[2360] to 122,36,[2361])),
+    ),
+    ForKw(
+        token::ForKw(at: testFile.octo:(122,37,[2362] to 122,40,[2365])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(122,40,[2365] to 122,41,[2366])),
+    ),
+    Underscore(
+        token::Underscore(at: testFile.octo:(122,41,[2366] to 122,42,[2367])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(122,42,[2367] to 122,43,[2368])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(122,44,[2369] to 122,45,[2370]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(122,45,[2370] to 122,46,[2371])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(122,46,[2371] to 122,47,[2372])),
+    ),
+    Universe(
+        Universe {
+            universe: Prop,
+            span: testFile.octo:(122,48,[2373] to 122,52,[2377]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(122,53,[2378] to 122,54,[2379])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(123,5,[2384] to 123,9,[2388])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(123,10,[2389] to 123,16,[2395]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(123,16,[2395] to 123,17,[2396])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(123,17,[2396] to 123,22,[2401]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(123,22,[2401] to 123,23,[2402])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(123,24,[2403] to 123,25,[2404]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(123,25,[2404] to 123,26,[2405])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(123,26,[2405] to 123,27,[2406])),
+    ),
+    Universe(
+        Universe {
+            universe: Prop,
+            span: testFile.octo:(123,28,[2407] to 123,32,[2411]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(123,33,[2412] to 123,34,[2413])),
+    ),
+    IndKw(
+        token::IndKw(at: testFile.octo:(124,9,[2422] to 124,12,[2425])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(124,13,[2426] to 124,14,[2427])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(124,14,[2427] to 124,20,[2433]),
+        },
+    ),
+    LSquare(
+        token::LSquare(at: testFile.octo:(124,20,[2433] to 124,21,[2434])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(124,21,[2434] to 124,22,[2435])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(124,22,[2435] to 124,27,[2440]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(124,27,[2440] to 124,28,[2441])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(124,29,[2442] to 124,30,[2443]),
+        },
+    ),
+    RSquare(
+        token::RSquare(at: testFile.octo:(124,30,[2443] to 124,31,[2444])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(124,31,[2444] to 124,32,[2445])),
+    ),
+    Universe(
+        Universe {
+            universe: Prop,
+            span: testFile.octo:(124,33,[2446] to 124,37,[2450]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(124,38,[2451] to 124,39,[2452])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(125,13,[2465] to 125,14,[2466])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equals,
+            span: testFile.octo:(125,14,[2466] to 125,20,[2472]),
+        },
+    ),
+    LSquare(
+        token::LSquare(at: testFile.octo:(125,20,[2472] to 125,21,[2473])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(125,21,[2473] to 125,22,[2474])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(125,22,[2474] to 125,27,[2479]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(125,27,[2479] to 125,28,[2480])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: left,
+            span: testFile.octo:(125,29,[2481] to 125,33,[2485]),
+        },
+    ),
+    RSquare(
+        token::RSquare(at: testFile.octo:(125,33,[2485] to 125,34,[2486])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(126,9,[2495] to 126,10,[2496])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(126,10,[2496] to 126,11,[2497])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(126,11,[2497] to 126,12,[2498])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(126,12,[2498] to 126,17,[2503]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(126,17,[2503] to 126,18,[2504])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(127,5,[2509] to 127,6,[2510])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(128,1,[2511] to 128,2,[2512])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(128,2,[2512] to 128,3,[2513])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(130,1,[2515] to 130,4,[2518])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reflexive,
+            span: testFile.octo:(130,5,[2519] to 130,14,[2528]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(130,15,[2529] to 130,16,[2530])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(130,17,[2531] to 130,21,[2535])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(130,21,[2535] to 130,22,[2536])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(130,22,[2536] to 130,23,[2537]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(130,23,[2537] to 130,24,[2538])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(130,25,[2539] to 130,28,[2542]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(130,28,[2542] to 130,29,[2543])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(130,30,[2544] to 130,31,[2545]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(130,31,[2545] to 130,32,[2546])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(130,33,[2547] to 130,34,[2548]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(130,34,[2548] to 130,35,[2549])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(130,35,[2549] to 130,36,[2550])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(130,37,[2551] to 130,43,[2557]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(130,43,[2557] to 130,44,[2558])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(130,44,[2558] to 130,45,[2559]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(130,45,[2559] to 130,46,[2560])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(130,47,[2561] to 130,48,[2562]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(130,48,[2562] to 130,49,[2563])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(130,49,[2563] to 130,50,[2564])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(130,50,[2564] to 130,51,[2565]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(130,51,[2565] to 130,52,[2566])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(130,53,[2567] to 130,54,[2568])),
+    ),
+    VconKw(
+        token::VconKw(at: testFile.octo:(131,5,[2573] to 131,9,[2577])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(131,9,[2577] to 131,10,[2578])),
+    ),
+    Number(
+        Number {
+            number: 0,
+            span: testFile.octo:(131,10,[2578] to 131,11,[2579]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(131,11,[2579] to 131,12,[2580])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(131,13,[2581] to 131,14,[2582])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equals,
+            span: testFile.octo:(131,14,[2582] to 131,20,[2588]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(131,20,[2588] to 131,21,[2589])),
+    ),
+    IndKw(
+        token::IndKw(at: testFile.octo:(131,22,[2590] to 131,25,[2593])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(131,26,[2594] to 131,27,[2595])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(131,27,[2595] to 131,33,[2601]),
+        },
+    ),
+    LSquare(
+        token::LSquare(at: testFile.octo:(131,33,[2601] to 131,34,[2602])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(131,34,[2602] to 131,35,[2603])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(131,35,[2603] to 131,40,[2608]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(131,40,[2608] to 131,41,[2609])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(131,42,[2610] to 131,43,[2611]),
+        },
+    ),
+    RSquare(
+        token::RSquare(at: testFile.octo:(131,43,[2611] to 131,44,[2612])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(131,44,[2612] to 131,45,[2613])),
+    ),
+    Universe(
+        Universe {
+            universe: Prop,
+            span: testFile.octo:(131,46,[2614] to 131,50,[2618]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(131,51,[2619] to 131,52,[2620])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(132,13,[2633] to 132,14,[2634])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equals,
+            span: testFile.octo:(132,14,[2634] to 132,20,[2640]),
+        },
+    ),
+    LSquare(
+        token::LSquare(at: testFile.octo:(132,20,[2640] to 132,21,[2641])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(132,21,[2641] to 132,22,[2642])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(132,22,[2642] to 132,27,[2647]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(132,27,[2647] to 132,28,[2648])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(132,29,[2649] to 132,30,[2650]),
+        },
+    ),
+    RSquare(
+        token::RSquare(at: testFile.octo:(132,30,[2650] to 132,31,[2651])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(133,5,[2656] to 133,6,[2657])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(133,6,[2657] to 133,7,[2658])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(134,1,[2659] to 134,2,[2660])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(134,2,[2660] to 134,3,[2661])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(136,1,[2663] to 136,4,[2666])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equalsCommutative,
+            span: testFile.octo:(136,5,[2667] to 136,22,[2684]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(136,23,[2685] to 136,24,[2686])),
+    ),
+    FuncKw(
+        token::FuncKw(at: testFile.octo:(136,25,[2687] to 136,29,[2691])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(136,30,[2692] to 136,31,[2693])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(136,31,[2693] to 136,32,[2694]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(136,32,[2694] to 136,33,[2695])),
+    ),
+    Universe(
+        Universe {
+            universe: Set,
+            span: testFile.octo:(136,34,[2696] to 136,37,[2699]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(136,37,[2699] to 136,38,[2700])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(136,39,[2701] to 136,40,[2702]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(136,40,[2702] to 136,41,[2703])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(136,42,[2704] to 136,43,[2705]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(136,43,[2705] to 136,44,[2706])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: y,
+            span: testFile.octo:(136,45,[2707] to 136,46,[2708]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(136,46,[2708] to 136,47,[2709])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(136,48,[2710] to 136,49,[2711]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(136,49,[2711] to 136,50,[2712])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xEqualsY,
+            span: testFile.octo:(136,51,[2713] to 136,59,[2721]),
+        },
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(136,59,[2721] to 136,60,[2722])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(136,61,[2723] to 136,67,[2729]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(136,67,[2729] to 136,68,[2730])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(136,68,[2730] to 136,69,[2731]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(136,69,[2731] to 136,70,[2732])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(136,71,[2733] to 136,72,[2734]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(136,72,[2734] to 136,73,[2735])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(136,73,[2735] to 136,74,[2736])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: y,
+            span: testFile.octo:(136,74,[2736] to 136,75,[2737]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(136,75,[2737] to 136,76,[2738])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(136,76,[2738] to 136,77,[2739])),
+    ),
+    Colon(
+        token::Colon(at: testFile.octo:(136,77,[2739] to 136,78,[2740])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(136,79,[2741] to 136,85,[2747]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(136,85,[2747] to 136,86,[2748])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(136,86,[2748] to 136,87,[2749]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(136,87,[2749] to 136,88,[2750])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: y,
+            span: testFile.octo:(136,89,[2751] to 136,90,[2752]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(136,90,[2752] to 136,91,[2753])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(136,91,[2753] to 136,92,[2754])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(136,92,[2754] to 136,93,[2755]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(136,93,[2755] to 136,94,[2756])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(136,95,[2757] to 136,96,[2758])),
+    ),
+    MatchKw(
+        token::MatchKw(at: testFile.octo:(137,5,[2763] to 137,10,[2768])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: xEqualsY,
+            span: testFile.octo:(137,11,[2769] to 137,19,[2777]),
+        },
+    ),
+    ReturnKw(
+        token::ReturnKw(at: testFile.octo:(138,5,[2782] to 138,11,[2788])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(138,11,[2788] to 138,12,[2789])),
+    ),
+    LSquare(
+        token::LSquare(at: testFile.octo:(138,12,[2789] to 138,13,[2790])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(138,13,[2790] to 138,14,[2791])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(138,14,[2791] to 138,19,[2796]),
+        },
+    ),
+    RSquare(
+        token::RSquare(at: testFile.octo:(138,19,[2796] to 138,20,[2797])),
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(138,20,[2797] to 138,21,[2798])),
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(138,22,[2799] to 138,23,[2800])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Equals,
+            span: testFile.octo:(139,9,[2809] to 139,15,[2815]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(139,15,[2815] to 139,16,[2816])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(139,16,[2816] to 139,17,[2817]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(139,17,[2817] to 139,18,[2818])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: right,
+            span: testFile.octo:(139,19,[2819] to 139,24,[2824]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(139,24,[2824] to 139,25,[2825])),
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(139,25,[2825] to 139,26,[2826])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(139,26,[2826] to 139,27,[2827]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(139,27,[2827] to 139,28,[2828])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(140,5,[2833] to 140,6,[2834])),
+    ),
+    CaseKw(
+        token::CaseKw(at: testFile.octo:(140,7,[2835] to 140,11,[2839])),
+    ),
+    AtSign(
+        token::AtSign(at: testFile.octo:(140,12,[2840] to 140,13,[2841])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equals,
+            span: testFile.octo:(140,13,[2841] to 140,19,[2847]),
+        },
+    ),
+    LCurly(
+        token::LCurly(at: testFile.octo:(140,20,[2848] to 140,21,[2849])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reflexive,
+            span: testFile.octo:(141,9,[2858] to 141,18,[2867]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(141,18,[2867] to 141,19,[2868])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: T,
+            span: testFile.octo:(141,19,[2868] to 141,20,[2869]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(141,20,[2869] to 141,21,[2870])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: x,
+            span: testFile.octo:(141,22,[2871] to 141,23,[2872]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(141,23,[2872] to 141,24,[2873])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(142,5,[2878] to 142,6,[2879])),
+    ),
+    RCurly(
+        token::RCurly(at: testFile.octo:(143,1,[2880] to 143,2,[2881])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(143,2,[2881] to 143,3,[2882])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(145,1,[2884] to 145,4,[2887])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: twoEqualsSelf,
+            span: testFile.octo:(145,5,[2888] to 145,18,[2901]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(145,19,[2902] to 145,20,[2903])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: reflexive,
+            span: testFile.octo:(145,21,[2904] to 145,30,[2913]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(145,30,[2913] to 145,31,[2914])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(145,31,[2914] to 145,34,[2917]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(145,34,[2917] to 145,35,[2918])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(145,36,[2919] to 145,38,[2921]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(145,38,[2921] to 145,39,[2922])),
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(145,39,[2922] to 145,40,[2923])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(147,1,[2925] to 147,4,[2928])),
+    ),
+    SymbolKw(
+        token::SymbolKw(at: testFile.octo:(147,5,[2929] to 147,11,[2935])),
+    ),
+    StringLiteral(
+        StringLiteral {
+            source: "\"ほげ\"",
+            value: "ほげ",
+            span: testFile.octo:(147,11,[2935] to 147,15,[2943]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(147,16,[2944] to 147,17,[2945])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: twoEqualsSelf,
+            span: testFile.octo:(147,18,[2946] to 147,31,[2959]),
+        },
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(147,31,[2959] to 147,32,[2960])),
+    ),
+    DefKw(
+        token::DefKw(at: testFile.octo:(153,1,[3108] to 153,4,[3111])),
+    ),
+    SymbolKw(
+        token::SymbolKw(at: testFile.octo:(153,5,[3112] to 153,11,[3118])),
+    ),
+    StringLiteral(
+        StringLiteral {
+            source: "\"ほげほげ\"",
+            value: "ほげほげ",
+            span: testFile.octo:(153,12,[3119] to 153,18,[3133]),
+        },
+    ),
+    Equal(
+        token::Equal(at: testFile.octo:(153,19,[3134] to 153,20,[3135])),
+    ),
+    SymbolKw(
+        token::SymbolKw(at: testFile.octo:(153,22,[3137] to 153,28,[3143])),
+    ),
+    StringLiteral(
+        StringLiteral {
+            source: "\"ほげ\"",
+            value: "ほげ",
+            span: testFile.octo:(153,29,[3144] to 153,33,[3152]),
+        },
+    ),
+    Semicolon(
+        token::Semicolon(at: testFile.octo:(153,33,[3152] to 153,34,[3153])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: equalsCommutative,
+            span: testFile.octo:(155,1,[3155] to 155,18,[3172]),
+        },
+    ),
+    LParen(
+        token::LParen(at: testFile.octo:(155,18,[3172] to 155,19,[3173])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: Nat,
+            span: testFile.octo:(155,19,[3173] to 155,22,[3176]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(155,22,[3176] to 155,23,[3177])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(155,24,[3178] to 155,26,[3180]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(155,26,[3180] to 155,27,[3181])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: n2,
+            span: testFile.octo:(155,28,[3182] to 155,30,[3184]),
+        },
+    ),
+    Comma(
+        token::Comma(at: testFile.octo:(155,30,[3184] to 155,31,[3185])),
+    ),
+    SimpleNameChain(
+        SimpleNameChain {
+            value: twoEqualsSelf,
+            span: testFile.octo:(155,32,[3186] to 155,45,[3199]),
+        },
+    ),
+    RParen(
+        token::RParen(at: testFile.octo:(155,45,[3199] to 155,46,[3200])),
+    ),
+]

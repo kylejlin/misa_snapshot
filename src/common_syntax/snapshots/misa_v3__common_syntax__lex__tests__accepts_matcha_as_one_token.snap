@@ -1,0 +1,12 @@
+---
+source: misa_v3/src/common_syntax/lex.rs
+expression: source.lex(test_file_id()).unwrap()
+---
+[
+    SimpleNameChain(
+        SimpleNameChain {
+            value: matcha,
+            span: testFile.octo:(1,1,[0] to 1,7,[6]),
+        },
+    ),
+]

@@ -1,0 +1,13 @@
+def EEmpty = ind @EEmpty: Prop {};
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+
+func eemptyToBool(ee: EEmpty): Bool {
+    match ee
+    return {
+        Bool
+    } 
+}

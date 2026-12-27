@@ -1,0 +1,67 @@
+---
+source: misa_v3/src/tests.rs
+expression: out
+---
+TransformedTermAndType {
+    term: func thunkyNatToNat(
+        dec thunky: ind @ThunkyNat: Set {
+            @zero
+            @succ(
+                predThunk: For(
+                    _: ind @Unit: Set {
+                        @unit
+                    },
+                ): ThunkyNat,
+            )
+        },
+    ): ind @Nat: Set {
+        @zero
+        @succ(pred: Nat)
+    } {
+        match thunky return {
+            ind @Nat: Set {
+                @zero
+                @succ(pred: Nat)
+            }
+        } case @zero {
+            vcon(
+                0,
+                @zero,
+                ind @Nat: Set {
+                    @zero
+                    @succ(pred: Nat)
+                },
+            )
+        } case @succ(predThunk) {
+            vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(pred: Nat)
+                },
+            )(thunkyNatToNat(predThunk(vcon(
+                0,
+                @unit,
+                ind @Unit: Set {
+                    @unit
+                },
+            ))))
+        }
+    },
+    type_: For(
+        thunky: ind @ThunkyNat: Set {
+            @zero
+            @succ(
+                predThunk: For(
+                    _: ind @Unit: Set {
+                        @unit
+                    },
+                ): ThunkyNat,
+            )
+        },
+    ): ind @Nat: Set {
+        @zero
+        @succ(pred: Nat)
+    },
+}

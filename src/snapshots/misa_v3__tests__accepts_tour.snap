@@ -1,0 +1,259 @@
+---
+source: misa_v3/src/tests.rs
+expression: out
+---
+TransformedTermAndType {
+    term: func(
+        T: Set,
+        x: T,
+        y: T,
+        xEqualsY: func(T: Set, left: T): For(_: T): Prop {
+            func Equals(right: T): Prop {
+                ind @Equals[@right: T]: Prop {
+                    @equals[@right: left]
+                }(@right: right)
+            }
+        }(T, x)(y),
+    ): func(T: Set, left: T): For(_: T): Prop {
+        func Equals(right: T): Prop {
+            ind @Equals[@right: T]: Prop {
+                @equals[@right: left]
+            }(@right: right)
+        }
+    }(T, y)(x) {
+        match xEqualsY return([@right]) {
+            func(T: Set, left: T): For(_: T): Prop {
+                func Equals(right: T): Prop {
+                    ind @Equals[@right: T]: Prop {
+                        @equals[@right: left]
+                    }(@right: right)
+                }
+            }(T, right)(x)
+        } case @equals {
+            func(
+                T: Set,
+                x: T,
+            ): func(T: Set, left: T): For(_: T): Prop {
+                func Equals(right: T): Prop {
+                    ind @Equals[@right: T]: Prop {
+                        @equals[@right: left]
+                    }(@right: right)
+                }
+            }(T, x)(x) {
+                vcon(
+                    0,
+                    @equals,
+                    ind @Equals[@right: T]: Prop {
+                        @equals[@right: x]
+                    },
+                )
+            }(T, x)
+        }
+    }(
+        ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        },
+        func succ(
+            pred: ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ): ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        } {
+            vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: pred)
+        }(func succ(
+            pred: ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ): ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        } {
+            vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: pred)
+        }(vcon(
+            0,
+            @zero,
+            ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ))),
+        func succ(
+            pred: ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ): ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        } {
+            vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: pred)
+        }(func succ(
+            pred: ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ): ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        } {
+            vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: pred)
+        }(vcon(
+            0,
+            @zero,
+            ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+        ))),
+        func(
+            T: Set,
+            x: T,
+        ): func(T: Set, left: T): For(_: T): Prop {
+            func Equals(right: T): Prop {
+                ind @Equals[@right: T]: Prop {
+                    @equals[@right: left]
+                }(@right: right)
+            }
+        }(T, x)(x) {
+            vcon(
+                0,
+                @equals,
+                ind @Equals[@right: T]: Prop {
+                    @equals[@right: x]
+                },
+            )
+        }(
+            ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            },
+            func succ(
+                pred: ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            ): ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            } {
+                vcon(
+                    1,
+                    @succ,
+                    ind @Nat: Set {
+                        @zero
+                        @succ(@pred: Nat)
+                    },
+                )(@pred: pred)
+            }(func succ(
+                pred: ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            ): ind @Nat: Set {
+                @zero
+                @succ(@pred: Nat)
+            } {
+                vcon(
+                    1,
+                    @succ,
+                    ind @Nat: Set {
+                        @zero
+                        @succ(@pred: Nat)
+                    },
+                )(@pred: pred)
+            }(vcon(
+                0,
+                @zero,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            ))),
+        ),
+    ),
+    type_: ind @Equals[
+        @right: ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        },
+    ]: Prop {
+        @equals[
+            @right: vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: vcon(
+                1,
+                @succ,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            )(@pred: vcon(
+                0,
+                @zero,
+                ind @Nat: Set {
+                    @zero
+                    @succ(@pred: Nat)
+                },
+            ))),
+        ]
+    }(@right: vcon(
+        1,
+        @succ,
+        ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        },
+    )(@pred: vcon(
+        1,
+        @succ,
+        ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        },
+    )(@pred: vcon(
+        0,
+        @zero,
+        ind @Nat: Set {
+            @zero
+            @succ(@pred: Nat)
+        },
+    )))),
+}

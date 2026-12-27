@@ -1,0 +1,25 @@
+[package]
+name = "misa_v3"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+nohash-hasher = "0.2.0"
+logos = "0.14.2"
+derivative = "2.2.0"
+bitvec = "1"
+leb128 = "0.2.5"
+
+[dependencies.xxhash-rust]
+version = "0.8.12"
+features = ["xxh3"]
+
+[build-dependencies]
+kiki = "7"
+walkdir = "2"
+sha256-string = { package = "sha256", version = "1.1.4" }
+
+[dev-dependencies]
+insta = "1.42.1"

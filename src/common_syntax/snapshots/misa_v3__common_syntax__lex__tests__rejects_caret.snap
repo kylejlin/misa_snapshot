@@ -1,0 +1,11 @@
+---
+source: misa_v3/src/common_syntax/lex.rs
+expression: source.lex(test_file_id()).unwrap_err()
+---
+LexError {
+    character: Char(
+        '^',
+    ),
+    position: TextPosition(1,22,[21]),
+    file_id: FileId(testFile.octo),
+}

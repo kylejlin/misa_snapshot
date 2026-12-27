@@ -1,0 +1,20 @@
+def EBool = ind @EBool: Prop {
+    @eFalse
+    @eTrue
+};
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+
+func eBoolToBool(eb: EBool): Bool {
+    match eb
+    return {
+        Bool
+    } case @eFalse {
+        vcon(0, @false, Bool)
+    } case @eTrue {
+        vcon(1, @true, Bool)
+    }
+}

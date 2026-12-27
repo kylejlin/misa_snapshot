@@ -1,0 +1,12 @@
+// This is a comment.
+def Nat = ind @Nat: Set { // This is also a comment.
+    @zero
+    @succ( // This is another comment.
+    // And so is this.
+        @pred: Nat)
+};
+
+Nat
+// This is yet another comment.
+
+// So many comments!

@@ -1,0 +1,11 @@
+---
+source: misa_v3/src/tests.rs
+expression: out
+---
+TransformedTermAndType {
+    term: ind @Nat: Set {
+        @zero
+        @succ(@pred: Nat)
+    },
+    type_: Set,
+}

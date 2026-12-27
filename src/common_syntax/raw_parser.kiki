@@ -1,0 +1,425 @@
+start Term
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum Term {
+    Callable(CallableTerm)
+    Uncallable(UncallableTerm)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum CallableTerm {
+    Name(NonUnderscoreName)
+    UnnamedDeb($UnnamedDeb)
+    NamedDeb(NamedDeb)
+    Universe($Universe)
+    Ind(Ind)
+    Vcon(Vcon)
+    Func(Func)
+    Match(Match)
+    Call(Call)
+    Stub(Stub)
+    Group(Group)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum UncallableTerm {
+    AliasDef(AliasDefTerm)
+    For(For)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct AliasDefTerm {
+    def_kw: $DefKw
+    name: SoftName
+    equal: $Equal
+    value: Term
+    semicolon: $Semicolon
+    next: Term
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct NamedDeb {
+    name: SoftName
+    deb: $ToBeNamedDeb
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Ind {
+    ind_kw: $IndKw
+    tags: OptAngleBracketedArgs
+    name: HardName
+    opt_recursor_rename: OptSoftName
+    selector_params: OptSquareBracketedParams
+    colon: $Colon
+    universe: $Universe
+    lcurly: $LCurly
+    vcon_defs: ZeroOrMoreVconDefs
+    rcurly: $RCurly
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptAngleBracketedArgs {
+    None
+    Some(AngleBracketedArgs)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct AngleBracketedArgs {
+    langle: $LAngle
+    args: OneOrMoreCommaSeparatedArgs
+    opt_trailing_comma: OptComma
+    rangle: $RAngle
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OneOrMoreCommaSeparatedArgs {
+    One(Arg)
+    Multiple(OneOrMoreCommaSeparatedArgs $Comma Arg)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum Arg {
+    Value(Term)
+    Label(HardName)
+    LabelValue(HardName $Colon Term)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptSquareBracketedParams {
+    None
+    Some(SquareBracketedParams)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct SquareBracketedParams {
+    lsquare: $LSquare
+    defs: OneOrMoreCommaSeparatedParams
+    opt_trailing_comma: OptComma
+    rsquare: $RSquare
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum ZeroOrMoreVconDefs {
+    Zero
+    Multiple(ZeroOrMoreVconDefs VconDef)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct VconDef {
+    variant_name: HardName
+    params: OptParenthesizedParams
+    selector_args: OptSquareBracketedArgs
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptParenthesizedParams {
+    None
+    Some(ParenthesizedParams)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct ParenthesizedParams {
+    lparen: $LParen
+    params: OneOrMoreCommaSeparatedParams
+    opt_trailing_comma: OptComma
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OneOrMoreCommaSeparatedParams {
+    One(Param)
+    Multiple(OneOrMoreCommaSeparatedParams $Comma Param)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Param {
+    label_and_or_name: LabelAndOrName
+    colon: $Colon
+    type_: Term
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum LabelAndOrName {
+    Name(SoftName)
+    Label(HardName)
+    LabelName(HardName SoftName)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct NameParam {
+    name: SoftName
+    colon: $Colon
+    type_: Term
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct LabelNameParam {
+    label: HardName
+    name: SoftName
+    colon: $Colon
+    type_: Term
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptSquareBracketedArgs {
+    None
+    Some(SquareBracketedArgs)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct SquareBracketedArgs {
+    lsquare: $LSquare
+    args: OneOrMoreCommaSeparatedArgs
+    opt_trailing_comma: OptComma
+    rsquare: $RSquare
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Vcon {
+    vcon_kw: $VconKw
+    lparen: $LParen
+    variant_index: $Number
+    comma_after_variant_index: $Comma
+    asserted_variant_name: HardName
+    comma_after_asserted_variant_name: $Comma
+    type_family: Term
+    opt_trailing_comma: OptComma
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct For {
+    for_kw: $ForKw
+    params: OptParenthesizedParams
+    colon: $Colon
+    output_type: Term
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Func {
+    func_kw: $FuncKw
+    recursor_name: OptSoftName
+    params: OptParenthesizedPossiblyDecreasingParams
+    colon: $Colon
+    output_type: Term
+    lcurly: $LCurly
+    output: Term
+    rcurly: $RCurly
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptParenthesizedPossiblyDecreasingParams {
+    None
+    Some(ParenthesizedPossiblyDecreasingParams)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct ParenthesizedPossiblyDecreasingParams {
+    lparen: $LParen
+    params: OneOrMoreCommaSeparatedPossiblyDecreasingParams
+    opt_trailing_comma: OptComma
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OneOrMoreCommaSeparatedPossiblyDecreasingParams {
+    One(PossiblyDecreasingParam)
+    Multiple(OneOrMoreCommaSeparatedPossiblyDecreasingParams $Comma PossiblyDecreasingParam)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct PossiblyDecreasingParam {
+    opt_dec_kw: OptDecKw
+    without_decreasing_info: Param
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptDecKw {
+    None
+    Some($DecKw)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Match {
+    match_kw: $MatchKw
+    matchee: Term
+    return_kw: $ReturnKw
+    output_type_params_clause: OptParenthesizedMatchOutputTypeParamsClause
+    output_type_clause_lcurly: $LCurly
+    output_type: Term
+    output_type_clause_rcurly: $RCurly
+    cases: ZeroOrMoreMatchCases
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptParenthesizedMatchOutputTypeParamsClause {
+    None
+    Some(ParenthesizedMatchOutputTypeParamsClause)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct ParenthesizedMatchOutputTypeParamsClause {
+    lparen: $LParen
+    clause: MatchOutputTypeParamsClause
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum MatchOutputTypeParamsClause {
+    Matchee(SoftName)
+    Selectors(SquareBracketedFieldReads)
+    SelectorsAndMatchee(SquareBracketedFieldReads $Comma SoftName)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct SquareBracketedFieldReads {
+    lsquare: $LSquare
+    reads: OneOrMoreCommaSeparatedFieldReads
+    opt_trailing_comma: OptComma
+    rsquare: $RSquare
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OneOrMoreCommaSeparatedFieldReads {
+    One(FieldRead)
+    Multiple(OneOrMoreCommaSeparatedFieldReads $Comma FieldRead)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct FieldRead {
+    label_and_or_name: LabelAndOrName
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum ZeroOrMoreMatchCases {
+    Zero
+    Multiple(ZeroOrMoreMatchCases MatchCase)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct MatchCase {
+    case_kw: $CaseKw
+    asserted_variant_name: HardName
+    params: OptParenthesizedFieldReads
+    lcurly: $LCurly
+    output: Term
+    rcurly: $RCurly
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptParenthesizedFieldReads {
+    None
+    Some(ParenthesizedFieldReads)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct ParenthesizedFieldReads {
+    lparen: $LParen
+    reads: OneOrMoreCommaSeparatedFieldReads
+    opt_trailing_comma: OptComma
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Call {
+    callee: CallableTerm
+    args: ParenthesizedOptArgs
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct ParenthesizedOptArgs {
+    lparen: $LParen
+    opt_args: OptArgs
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptArgs {
+    None
+    Some(OneOrMoreCommaSeparatedArgs OptComma)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Stub {
+    stub_kw: $StubKw
+    lparen: $LParen
+    type_: Term
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct Group {
+    lparen: $LParen
+    term: Term
+    rparen: $RParen
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum Name {
+    NonUnderscore(NonUnderscoreName)
+    Underscore($Underscore)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum NonUnderscoreName {
+    SimpleNameChain($SimpleNameChain)
+    Generalized($SymbolKw $StringLiteral)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct HardName {
+    at_sign: $AtSign
+    name: Name
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct SoftName {
+    raw: Name
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptSoftName {
+    None
+    Some(SoftName)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+enum OptComma {
+    None
+    Some($Comma)
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+terminal Token {
+    $DefKw: crate::common_syntax::lex::token::DefKw
+    $IndKw: crate::common_syntax::lex::token::IndKw
+    $VconKw: crate::common_syntax::lex::token::VconKw
+    $ForKw: crate::common_syntax::lex::token::ForKw
+    $FuncKw: crate::common_syntax::lex::token::FuncKw
+    $DecKw: crate::common_syntax::lex::token::DecKw
+    $MatchKw: crate::common_syntax::lex::token::MatchKw
+    $ReturnKw: crate::common_syntax::lex::token::ReturnKw
+    $CaseKw: crate::common_syntax::lex::token::CaseKw
+    $StubKw: crate::common_syntax::lex::token::StubKw
+    $SymbolKw: crate::common_syntax::lex::token::SymbolKw
+    $LParen: crate::common_syntax::lex::token::LParen
+    $RParen: crate::common_syntax::lex::token::RParen
+    $LAngle: crate::common_syntax::lex::token::LAngle
+    $RAngle: crate::common_syntax::lex::token::RAngle
+    $LCurly: crate::common_syntax::lex::token::LCurly
+    $RCurly: crate::common_syntax::lex::token::RCurly
+    $LSquare: crate::common_syntax::lex::token::LSquare
+    $RSquare: crate::common_syntax::lex::token::RSquare
+    $Comma: crate::common_syntax::lex::token::Comma
+    $Colon: crate::common_syntax::lex::token::Colon
+    $Semicolon: crate::common_syntax::lex::token::Semicolon
+    $Underscore: crate::common_syntax::lex::token::Underscore
+    $AtSign: crate::common_syntax::lex::token::AtSign
+    $Equal: crate::common_syntax::lex::token::Equal
+    $SimpleNameChain: crate::common_syntax::lex::token::SimpleNameChain
+    $StringLiteral: crate::common_syntax::lex::token::StringLiteral
+    $UnnamedDeb: crate::common_syntax::lex::token::UnnamedDeb
+    $ToBeNamedDeb: crate::common_syntax::lex::token::ToBeNamedDeb
+    $Universe: crate::common_syntax::lex::token::Universe
+    $Number: crate::common_syntax::lex::token::Number
+}

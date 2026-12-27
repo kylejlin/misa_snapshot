@@ -1,0 +1,354 @@
+---
+source: misa_v3/src/common_syntax/parse.rs
+expression: term
+---
+Call(
+    Call {
+        callee: Group(
+            Group {
+                parens: (
+                    token::LParen(at: parenthesizedLet.octo:(1,1,[0] to 1,2,[1])),
+                    token::RParen(at: parenthesizedLet.octo:(3,5,[86] to 3,6,[87])),
+                ),
+                term: AliasDefTerm(
+                    AliasDefTerm {
+                        def_kw: token::DefKw(at: parenthesizedLet.octo:(1,2,[1] to 1,5,[4])),
+                        name: SoftNameNode {
+                            raw: NonUnderscore(
+                                SimpleNameChain(
+                                    SimpleNameChain {
+                                        value: f,
+                                        span: parenthesizedLet.octo:(1,6,[5] to 1,7,[6]),
+                                    },
+                                ),
+                            ),
+                        },
+                        equal: token::Equal(at: parenthesizedLet.octo:(1,8,[7] to 1,9,[8])),
+                        value: Func(
+                            Func {
+                                func_kw: token::FuncKw(at: parenthesizedLet.octo:(1,10,[9] to 1,14,[13])),
+                                recursor_name: Some(
+                                    SoftNameNode {
+                                        raw: NonUnderscore(
+                                            SimpleNameChain(
+                                                SimpleNameChain {
+                                                    value: funcIdentity,
+                                                    span: parenthesizedLet.octo:(1,15,[14] to 1,27,[26]),
+                                                },
+                                            ),
+                                        ),
+                                    },
+                                ),
+                                params: Some(
+                                    DelimitedCommaSeparatedNodes {
+                                        delimiters: (
+                                            token::LParen(at: parenthesizedLet.octo:(1,27,[26] to 1,28,[27])),
+                                            token::RParen(at: parenthesizedLet.octo:(1,51,[50] to 1,52,[51])),
+                                        ),
+                                        nodes: [
+                                            ParamWithDecreasingInfo {
+                                                opt_dec_kw: None,
+                                                without_decreasing_info: Param {
+                                                    label_and_or_name: Name(
+                                                        SoftNameNode {
+                                                            raw: NonUnderscore(
+                                                                SimpleNameChain(
+                                                                    SimpleNameChain {
+                                                                        value: g,
+                                                                        span: parenthesizedLet.octo:(1,28,[27] to 1,29,[28]),
+                                                                    },
+                                                                ),
+                                                            ),
+                                                        },
+                                                    ),
+                                                    colon: token::Colon(at: parenthesizedLet.octo:(1,29,[28] to 1,30,[29])),
+                                                    type_: Forall(
+                                                        Forall {
+                                                            for_kw: token::ForKw(at: parenthesizedLet.octo:(1,31,[30] to 1,34,[33])),
+                                                            params: Some(
+                                                                DelimitedCommaSeparatedNodes {
+                                                                    delimiters: (
+                                                                        token::LParen(at: parenthesizedLet.octo:(1,34,[33] to 1,35,[34])),
+                                                                        token::RParen(at: parenthesizedLet.octo:(1,47,[46] to 1,48,[47])),
+                                                                    ),
+                                                                    nodes: [
+                                                                        Param {
+                                                                            label_and_or_name: Name(
+                                                                                SoftNameNode {
+                                                                                    raw: NonUnderscore(
+                                                                                        SimpleNameChain(
+                                                                                            SimpleNameChain {
+                                                                                                value: A,
+                                                                                                span: parenthesizedLet.octo:(1,35,[34] to 1,36,[35]),
+                                                                                            },
+                                                                                        ),
+                                                                                    ),
+                                                                                },
+                                                                            ),
+                                                                            colon: token::Colon(at: parenthesizedLet.octo:(1,36,[35] to 1,37,[36])),
+                                                                            type_: Universe(
+                                                                                Universe {
+                                                                                    universe: Set,
+                                                                                    span: parenthesizedLet.octo:(1,38,[37] to 1,41,[40]),
+                                                                                },
+                                                                            ),
+                                                                        },
+                                                                        Param {
+                                                                            label_and_or_name: Name(
+                                                                                SoftNameNode {
+                                                                                    raw: NonUnderscore(
+                                                                                        SimpleNameChain(
+                                                                                            SimpleNameChain {
+                                                                                                value: a,
+                                                                                                span: parenthesizedLet.octo:(1,43,[42] to 1,44,[43]),
+                                                                                            },
+                                                                                        ),
+                                                                                    ),
+                                                                                },
+                                                                            ),
+                                                                            colon: token::Colon(at: parenthesizedLet.octo:(1,44,[43] to 1,45,[44])),
+                                                                            type_: Name(
+                                                                                SimpleNameChain(
+                                                                                    SimpleNameChain {
+                                                                                        value: A,
+                                                                                        span: parenthesizedLet.octo:(1,46,[45] to 1,47,[46]),
+                                                                                    },
+                                                                                ),
+                                                                            ),
+                                                                        },
+                                                                    ],
+                                                                    post_node_commas: [
+                                                                        token::Comma(at: parenthesizedLet.octo:(1,41,[40] to 1,42,[41])),
+                                                                    ],
+                                                                },
+                                                            ),
+                                                            colon: token::Colon(at: parenthesizedLet.octo:(1,48,[47] to 1,49,[48])),
+                                                            output_type: Name(
+                                                                SimpleNameChain(
+                                                                    SimpleNameChain {
+                                                                        value: A,
+                                                                        span: parenthesizedLet.octo:(1,50,[49] to 1,51,[50]),
+                                                                    },
+                                                                ),
+                                                            ),
+                                                        },
+                                                    ),
+                                                },
+                                            },
+                                        ],
+                                        post_node_commas: [],
+                                    },
+                                ),
+                                colon: token::Colon(at: parenthesizedLet.octo:(1,52,[51] to 1,53,[52])),
+                                output_type: Forall(
+                                    Forall {
+                                        for_kw: token::ForKw(at: parenthesizedLet.octo:(1,54,[53] to 1,57,[56])),
+                                        params: Some(
+                                            DelimitedCommaSeparatedNodes {
+                                                delimiters: (
+                                                    token::LParen(at: parenthesizedLet.octo:(1,57,[56] to 1,58,[57])),
+                                                    token::RParen(at: parenthesizedLet.octo:(1,70,[69] to 1,71,[70])),
+                                                ),
+                                                nodes: [
+                                                    Param {
+                                                        label_and_or_name: Name(
+                                                            SoftNameNode {
+                                                                raw: NonUnderscore(
+                                                                    SimpleNameChain(
+                                                                        SimpleNameChain {
+                                                                            value: A,
+                                                                            span: parenthesizedLet.octo:(1,58,[57] to 1,59,[58]),
+                                                                        },
+                                                                    ),
+                                                                ),
+                                                            },
+                                                        ),
+                                                        colon: token::Colon(at: parenthesizedLet.octo:(1,59,[58] to 1,60,[59])),
+                                                        type_: Universe(
+                                                            Universe {
+                                                                universe: Set,
+                                                                span: parenthesizedLet.octo:(1,61,[60] to 1,64,[63]),
+                                                            },
+                                                        ),
+                                                    },
+                                                    Param {
+                                                        label_and_or_name: Name(
+                                                            SoftNameNode {
+                                                                raw: NonUnderscore(
+                                                                    SimpleNameChain(
+                                                                        SimpleNameChain {
+                                                                            value: a,
+                                                                            span: parenthesizedLet.octo:(1,66,[65] to 1,67,[66]),
+                                                                        },
+                                                                    ),
+                                                                ),
+                                                            },
+                                                        ),
+                                                        colon: token::Colon(at: parenthesizedLet.octo:(1,67,[66] to 1,68,[67])),
+                                                        type_: Name(
+                                                            SimpleNameChain(
+                                                                SimpleNameChain {
+                                                                    value: A,
+                                                                    span: parenthesizedLet.octo:(1,69,[68] to 1,70,[69]),
+                                                                },
+                                                            ),
+                                                        ),
+                                                    },
+                                                ],
+                                                post_node_commas: [
+                                                    token::Comma(at: parenthesizedLet.octo:(1,64,[63] to 1,65,[64])),
+                                                ],
+                                            },
+                                        ),
+                                        colon: token::Colon(at: parenthesizedLet.octo:(1,71,[70] to 1,72,[71])),
+                                        output_type: Name(
+                                            SimpleNameChain(
+                                                SimpleNameChain {
+                                                    value: A,
+                                                    span: parenthesizedLet.octo:(1,73,[72] to 1,74,[73]),
+                                                },
+                                            ),
+                                        ),
+                                    },
+                                ),
+                                curly_brackets: (
+                                    token::LCurly(at: parenthesizedLet.octo:(1,75,[74] to 1,76,[75])),
+                                    token::RCurly(at: parenthesizedLet.octo:(3,1,[82] to 3,2,[83])),
+                                ),
+                                output: Name(
+                                    SimpleNameChain(
+                                        SimpleNameChain {
+                                            value: g,
+                                            span: parenthesizedLet.octo:(2,5,[80] to 2,6,[81]),
+                                        },
+                                    ),
+                                ),
+                            },
+                        ),
+                        semicolon: token::Semicolon(at: parenthesizedLet.octo:(3,2,[83] to 3,3,[84])),
+                        next: Name(
+                            SimpleNameChain(
+                                SimpleNameChain {
+                                    value: f,
+                                    span: parenthesizedLet.octo:(3,4,[85] to 3,5,[86]),
+                                },
+                            ),
+                        ),
+                    },
+                ),
+            },
+        ),
+        args: DelimitedCommaSeparatedNodes {
+            delimiters: (
+                token::LParen(at: parenthesizedLet.octo:(3,6,[87] to 3,7,[88])),
+                token::RParen(at: parenthesizedLet.octo:(3,43,[124] to 3,44,[125])),
+            ),
+            nodes: [
+                Value(
+                    Func(
+                        Func {
+                            func_kw: token::FuncKw(at: parenthesizedLet.octo:(3,7,[88] to 3,11,[92])),
+                            recursor_name: Some(
+                                SoftNameNode {
+                                    raw: NonUnderscore(
+                                        SimpleNameChain(
+                                            SimpleNameChain {
+                                                value: identity,
+                                                span: parenthesizedLet.octo:(3,12,[93] to 3,20,[101]),
+                                            },
+                                        ),
+                                    ),
+                                },
+                            ),
+                            params: Some(
+                                DelimitedCommaSeparatedNodes {
+                                    delimiters: (
+                                        token::LParen(at: parenthesizedLet.octo:(3,20,[101] to 3,21,[102])),
+                                        token::RParen(at: parenthesizedLet.octo:(3,33,[114] to 3,34,[115])),
+                                    ),
+                                    nodes: [
+                                        ParamWithDecreasingInfo {
+                                            opt_dec_kw: None,
+                                            without_decreasing_info: Param {
+                                                label_and_or_name: Name(
+                                                    SoftNameNode {
+                                                        raw: NonUnderscore(
+                                                            SimpleNameChain(
+                                                                SimpleNameChain {
+                                                                    value: A,
+                                                                    span: parenthesizedLet.octo:(3,21,[102] to 3,22,[103]),
+                                                                },
+                                                            ),
+                                                        ),
+                                                    },
+                                                ),
+                                                colon: token::Colon(at: parenthesizedLet.octo:(3,22,[103] to 3,23,[104])),
+                                                type_: Universe(
+                                                    Universe {
+                                                        universe: Set,
+                                                        span: parenthesizedLet.octo:(3,24,[105] to 3,27,[108]),
+                                                    },
+                                                ),
+                                            },
+                                        },
+                                        ParamWithDecreasingInfo {
+                                            opt_dec_kw: None,
+                                            without_decreasing_info: Param {
+                                                label_and_or_name: Name(
+                                                    SoftNameNode {
+                                                        raw: NonUnderscore(
+                                                            SimpleNameChain(
+                                                                SimpleNameChain {
+                                                                    value: a,
+                                                                    span: parenthesizedLet.octo:(3,29,[110] to 3,30,[111]),
+                                                                },
+                                                            ),
+                                                        ),
+                                                    },
+                                                ),
+                                                colon: token::Colon(at: parenthesizedLet.octo:(3,30,[111] to 3,31,[112])),
+                                                type_: Name(
+                                                    SimpleNameChain(
+                                                        SimpleNameChain {
+                                                            value: A,
+                                                            span: parenthesizedLet.octo:(3,32,[113] to 3,33,[114]),
+                                                        },
+                                                    ),
+                                                ),
+                                            },
+                                        },
+                                    ],
+                                    post_node_commas: [
+                                        token::Comma(at: parenthesizedLet.octo:(3,27,[108] to 3,28,[109])),
+                                    ],
+                                },
+                            ),
+                            colon: token::Colon(at: parenthesizedLet.octo:(3,34,[115] to 3,35,[116])),
+                            output_type: Name(
+                                SimpleNameChain(
+                                    SimpleNameChain {
+                                        value: A,
+                                        span: parenthesizedLet.octo:(3,36,[117] to 3,37,[118]),
+                                    },
+                                ),
+                            ),
+                            curly_brackets: (
+                                token::LCurly(at: parenthesizedLet.octo:(3,38,[119] to 3,39,[120])),
+                                token::RCurly(at: parenthesizedLet.octo:(3,42,[123] to 3,43,[124])),
+                            ),
+                            output: Name(
+                                SimpleNameChain(
+                                    SimpleNameChain {
+                                        value: a,
+                                        span: parenthesizedLet.octo:(3,40,[121] to 3,41,[122]),
+                                    },
+                                ),
+                            ),
+                        },
+                    ),
+                ),
+            ],
+            post_node_commas: [],
+        },
+    },
+)

@@ -1,0 +1,17 @@
+def EUnit = ind @EUnit: Prop {
+    @eUnit
+};
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+
+func eunitToBool(eu: EUnit): Bool {
+    match eu
+    return {
+        Bool
+    } case @eUnit {
+        vcon(0, @false, Bool)
+    }
+}

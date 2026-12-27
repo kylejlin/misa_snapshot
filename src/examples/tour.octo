@@ -1,0 +1,155 @@
+def Nat = ind @Nat: Set {
+    @zero
+    @succ(@pred: Nat)
+};
+
+def zero = vcon(0, @zero, Nat);
+
+def succ = func succ(pred: Nat): Nat {
+    vcon(1, @succ, Nat)(@pred)
+};
+
+def List = func List(T: Set): Set {
+    ind @List: Set {
+        @nil
+        @cons(@head: T, @tail: List)
+    }
+};
+
+def nil = func nil(T: Set): List(T) {
+    vcon(0, @nil, List(T))
+};
+
+def cons = func getCons(T: Set): For(_: T, _: List(T)): List(T) {
+    func cons(head: T, tail: List(T)): List(T) {
+        vcon(1, @cons, List(T))(@head, @tail)
+    }
+};
+
+def natNil = nil(Nat);
+
+def natCons = cons(Nat);
+
+def add = func add(dec a: Nat, b: Nat): Nat {
+    match a
+    return {
+        Nat
+    } case @zero {
+        b
+    } case @succ(@pred aPred) {
+        succ(add(aPred, b))
+    }
+};
+
+def addUsingDeb = func(dec a: Nat, b: Nat): Nat {
+    match a
+    return {
+        Nat
+    } case @zero {
+        b
+    } case @succ(@pred aPred) {
+        succ($$1(aPred$0, b))
+    }
+};
+
+def sum = func sum(dec x: List(Nat)): Nat {
+    match x
+    return {
+        Nat
+    } case @nil {
+        zero
+    } case @cons(@head xHead, @tail xTail) {
+        add(xHead, sum(xTail))
+    }
+};
+
+def reduce = func reduce(T: Set, U: Set, dec list: List(T), accumulator: U, f: For(element: T, accumulator: U): U): U {
+    match list
+    return {
+        U
+    } case @nil {
+        accumulator
+    } case @cons(@head lHead, @tail lTail) {
+        reduce(T, U, lTail, f(lHead, accumulator), f)
+    }
+};
+
+def reduceUsingDebs = func reduce(T: Set, U: Set, dec list: List(T), accumulator: U, f: For(element: T, accumulator: U): U): U {
+    match list
+    return {
+        U
+    } case @nil {
+        accumulator
+    } case @cons(@head, @tail) {
+        $$2(T, U, $$0, f(head$1, accumulator), f)
+    }
+};
+
+def sumUsingReduce = func sumUsingReduce(x: List(Nat)): Nat {
+    reduce(Nat, Nat, x, zero, add)
+};
+
+def n1 = succ(zero);
+
+def n2 = succ(n1);
+
+def n4 = add(n2, n2);
+
+def n8 = add(n4, n4);
+
+def x1 = natCons(n1, natNil);
+
+def x21 = natCons(n2, x1);
+
+def x421 = natCons(n4, x21);
+
+def x8421 = natCons(n8, x421);
+
+def part1Deliverable = sum(x8421);
+
+def implementMeLater = stub(Prop);
+
+def partialImplementation = reduce(
+    stub(Set),
+    stub(Set),
+    stub(List(stub(Set))),
+    stub(stub(Set)),
+    func merge(left: stub(Set), _: stub(Set)): stub(Set) {
+        left
+    },
+);
+
+def Equals = func(T: Set, left: T): For(_: T): Prop {
+    func Equals(right: T): Prop {
+        ind @Equals[@right: T]: Prop {
+            @equals[@right: left]
+        }(@right)
+    }
+};
+
+def reflexive = func(T: Set, x: T): Equals(T, x)(x) {
+    vcon(0, @equals, ind @Equals[@right: T]: Prop {
+            @equals[@right: x]
+    })
+};
+
+def equalsCommutative = func (T: Set, x: T, y: T, xEqualsY: Equals(T, x)(y)): Equals(T, y)(x) {
+    match xEqualsY
+    return([@right]) {
+        Equals(T, right)(x)
+    } case @equals {
+        reflexive(T, x)
+    }
+};
+
+def twoEqualsSelf = reflexive(Nat, n2);
+
+def symbol"ほげ" = twoEqualsSelf;
+
+// The spaces between `symbol` and the string
+// are **not** idiomatic.
+// However, they are syntactically valid,
+// so we should test this case.
+def symbol "ほげほげ" =  symbol "ほげ";
+
+equalsCommutative(Nat, n2, n2, twoEqualsSelf)

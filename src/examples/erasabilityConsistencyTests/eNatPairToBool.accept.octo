@@ -1,0 +1,26 @@
+def And = func And(A: Prop, B: Prop): Prop {
+    ind @And: Prop {
+        @and(a: A, b: B)
+    }
+};
+
+def ENat = ind @ENat: Prop {
+    @eZero
+    @eSucc(n: ENat)
+};
+
+def ENatPair = And(ENat, ENat);
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+
+func eNatPairToBool(pair: ENatPair): Bool {
+    match pair
+    return {
+        Bool
+    } case @and(_, _) {
+        vcon(0, @false, Bool)
+    }
+}

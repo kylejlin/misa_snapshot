@@ -1,0 +1,123 @@
+---
+source: misa_v3/src/common_syntax/parse.rs
+expression: term
+---
+AliasDefTerm(
+    AliasDefTerm {
+        def_kw: token::DefKw(at: comments.octo:(2,1,[22] to 2,4,[25])),
+        name: SoftNameNode {
+            raw: NonUnderscore(
+                SimpleNameChain(
+                    SimpleNameChain {
+                        value: Nat,
+                        span: comments.octo:(2,5,[26] to 2,8,[29]),
+                    },
+                ),
+            ),
+        },
+        equal: token::Equal(at: comments.octo:(2,9,[30] to 2,10,[31])),
+        value: Ind(
+            Ind {
+                ind_kw: token::IndKw(at: comments.octo:(2,11,[32] to 2,14,[35])),
+                tags: None,
+                opt_recursor_rename: None,
+                hard_name: HardNameNode {
+                    at_sign: token::AtSign(at: comments.octo:(2,15,[36] to 2,16,[37])),
+                    name: NonUnderscore(
+                        SimpleNameChain(
+                            SimpleNameChain {
+                                value: Nat,
+                                span: comments.octo:(2,16,[37] to 2,19,[40]),
+                            },
+                        ),
+                    ),
+                },
+                selector_params: None,
+                colon: token::Colon(at: comments.octo:(2,19,[40] to 2,20,[41])),
+                universe: Universe {
+                    universe: Set,
+                    span: comments.octo:(2,21,[42] to 2,24,[45]),
+                },
+                curly_brackets: (
+                    token::LCurly(at: comments.octo:(2,25,[46] to 2,26,[47])),
+                    token::RCurly(at: comments.octo:(7,1,[167] to 7,2,[168])),
+                ),
+                vcon_defs: [
+                    VconDef {
+                        variant_name: HardNameNode {
+                            at_sign: token::AtSign(at: comments.octo:(3,5,[79] to 3,6,[80])),
+                            name: NonUnderscore(
+                                SimpleNameChain(
+                                    SimpleNameChain {
+                                        value: zero,
+                                        span: comments.octo:(3,6,[80] to 3,10,[84]),
+                                    },
+                                ),
+                            ),
+                        },
+                        params: None,
+                        selector_args: None,
+                    },
+                    VconDef {
+                        variant_name: HardNameNode {
+                            at_sign: token::AtSign(at: comments.octo:(4,5,[89] to 4,6,[90])),
+                            name: NonUnderscore(
+                                SimpleNameChain(
+                                    SimpleNameChain {
+                                        value: succ,
+                                        span: comments.octo:(4,6,[90] to 4,10,[94]),
+                                    },
+                                ),
+                            ),
+                        },
+                        params: Some(
+                            DelimitedCommaSeparatedNodes {
+                                delimiters: (
+                                    token::LParen(at: comments.octo:(4,10,[94] to 4,11,[95])),
+                                    token::RParen(at: comments.octo:(6,19,[165] to 6,20,[166])),
+                                ),
+                                nodes: [
+                                    Param {
+                                        label_and_or_name: Label(
+                                            HardNameNode {
+                                                at_sign: token::AtSign(at: comments.octo:(6,9,[155] to 6,10,[156])),
+                                                name: NonUnderscore(
+                                                    SimpleNameChain(
+                                                        SimpleNameChain {
+                                                            value: pred,
+                                                            span: comments.octo:(6,10,[156] to 6,14,[160]),
+                                                        },
+                                                    ),
+                                                ),
+                                            },
+                                        ),
+                                        colon: token::Colon(at: comments.octo:(6,14,[160] to 6,15,[161])),
+                                        type_: Name(
+                                            SimpleNameChain(
+                                                SimpleNameChain {
+                                                    value: Nat,
+                                                    span: comments.octo:(6,16,[162] to 6,19,[165]),
+                                                },
+                                            ),
+                                        ),
+                                    },
+                                ],
+                                post_node_commas: [],
+                            },
+                        ),
+                        selector_args: None,
+                    },
+                ],
+            },
+        ),
+        semicolon: token::Semicolon(at: comments.octo:(7,2,[168] to 7,3,[169])),
+        next: Name(
+            SimpleNameChain(
+                SimpleNameChain {
+                    value: Nat,
+                    span: comments.octo:(9,1,[171] to 9,4,[174]),
+                },
+            ),
+        ),
+    },
+)

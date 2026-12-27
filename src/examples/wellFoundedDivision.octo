@@ -1,0 +1,382 @@
+def Nat = ind @Nat: Set {
+    @zero
+    @succ(pred: Nat)
+};
+def zero = vcon(0, @zero, Nat);
+def succ = vcon(1, @succ, Nat);
+
+def CurriedLe = func CurriedLe(left: Nat): For(right: Nat): Prop {
+    ind @Le[right: Nat]: Prop {
+        @leRefl[left]
+        @leStep(r: Nat, h: Le(r))[succ(r)]
+    }
+};
+
+def Le = func Le(left: Nat, right: Nat): Prop {
+    CurriedLe(left)(right)
+};
+def leRefl = func leRefl(left: Nat): Le(left, left) {
+    vcon(0, @leRefl, CurriedLe(left))
+};
+def leStep = func leStep(left: Nat, r: Nat, h: Le(left, r)): Le(left, succ(r)) {
+    vcon(1, @leStep, CurriedLe(left))(r, h)
+};
+
+def Lt = func Lt(left: Nat, right: Nat): Prop {
+    Le(succ(left), right)
+};
+
+def CurriedAcc = func CurriedAcc(T: Set, R: For(left: T, right: T): Prop): For(x: T): Prop {
+    ind @Acc[x: T]: Prop {
+        @accIntro(x: T, ih: For(y: T, hy: R(y, x)): Acc(y))[x]
+    }
+};
+
+def Acc = func Acc(T: Set, R: For(left: T, right: T): Prop, x: T): Prop {
+    CurriedAcc(T, R)(x)
+};
+
+def accIntro = func accIntro(T: Set, R: For(left: T, right: T): Prop, x: T, ih: For(y: T, hy: R(y, x)): Acc(T, R, y)): Acc(T, R, x) {
+    vcon(0, @accIntro, CurriedAcc(T, R))(x, ih)
+};
+
+def WellFounded = func WellFounded(T: Set, R: For(left: T, right: T): Prop): Prop {
+    For(x: T): Acc(T, R, x)
+};
+
+def wfFix = func wfFix(
+    T: Set,
+    R: For(left: T, right: T): Prop,
+    Motive: For(x: T): Set,
+    F: For(x: T, ih: For(y: T, hy: R(y, x)): Motive(y)): Motive(x),
+    x: T,
+    dec a: Acc(T, R, x),
+): Motive(x) {
+    F(
+        x,
+        func ih(y: T, hy: R(y, x)): Motive(y) {
+            wfFix(
+                T, 
+                R, 
+                Motive,
+                F,
+                y, 
+                match a return([aSelector/x]) { For(z: T, hz: R(z, aSelector/x)): Acc(T, R, z) }
+                case @accIntro(_, a/ih) {
+                    a/ih
+                }(y, hy),
+            )
+        },
+    )
+};
+
+def Bool = ind @Bool: Set {
+    @false
+    @true
+};
+def false = vcon(0, @false, Bool);
+def true = vcon(1, @true, Bool);
+
+def le = func le(dec a: Nat, b: Nat): Bool {
+    match a return { Bool }
+    case @zero { true }
+    case @succ(a/pred) {
+        match b return { Bool }
+        case @zero { false }
+        case @succ(b/pred) { le(a/pred, b/pred) }
+    }
+};
+
+def lt = func lt(a: Nat, b: Nat): Bool {
+    le(succ(a), b)
+};
+
+def sub = func sub(dec a: Nat, b: Nat): Nat {
+    match a return { Nat }
+    case @zero { zero }
+    case @succ(a/pred) {
+        match b return { Nat }
+        case @zero { a }
+        case @succ(b/pred) { sub(a/pred, b/pred) }
+    }
+};
+
+def CurriedEq = func CurriedEq(T: Set, left: T): For(right: T): Prop {
+    ind @Eq[right: T]: Prop {
+        @eqRefl[left]
+    }
+};
+
+def Eq = func Eq(T: Set, left: T, right: T): Prop {
+    CurriedEq(T, left)(right)
+};
+def eqRefl = func eqRefl(T: Set, left: T): Eq(T, left, left) {
+    vcon(0, @eqRefl, CurriedEq(T, left))
+};
+
+def True = ind @True: Prop {
+    @unit
+};
+def unit = vcon(0, @unit, True);
+
+def False = ind @False: Prop {};
+
+def ltZero = func ltZero(a: Nat, h: Lt(a, zero)): False {
+    match h
+    return([h/right]) {
+        match h/right return { Prop }
+        case @zero { False }
+        case @succ(_) { True }
+    } case @leRefl {
+        unit
+    } case @leStep(_, _) {
+        unit
+    }
+};
+
+def Or = func Or(A: Prop, B: Prop): Prop {
+    ind @Or: Prop {
+        @orLeft(value: A)
+        @orRight(value: B)
+    }
+};
+def orLeft = func orLeft(A: Prop, B: Prop, value: A): Or(A, B) {
+    vcon(0, @orLeft, Or(A, B))(value)
+};
+def orRight = func orRight(A: Prop, B: Prop, value: B): Or(A, B) {
+    vcon(1, @orRight, Or(A, B))(value)
+};
+
+def succPreservesOrder = func succPreservesOrder(a: Nat, b: Nat, dec aLeB: Le(a, b)): Le(succ(a), succ(b)) {
+    match aLeB
+    return([aLeB/right]) {
+        Le(succ(a), succ(aLeB/right))
+    } case @leRefl {
+        leRefl(succ(a))
+    } case @leStep(aLeB/r, aLeB/h) {
+        leStep(
+            succ(a),
+            succ(aLeB/r),
+            succPreservesOrder(a, aLeB/r, aLeB/h),
+        )
+    }
+};
+
+def ltImpliesLe = func ltImpliesLe(a: Nat, b: Nat, dec h: Lt(a, b)): Le(a, b) {
+    match h
+    return([h/right]) {
+        Le(a, h/right)
+    } case @leRefl {
+        leStep(
+            a,
+            a,
+            leRefl(a),
+        )
+    } case @leStep(h/r, h/h) {
+        leStep(
+            a,
+            h/r,
+            ltImpliesLe(a, h/r, h/h),
+        )
+    }
+};
+
+def leImpliesEqOrLt = func leImpliesEqOrLt(a: Nat, b: Nat, dec h: Le(a, b)): Or(Eq(Nat, a, b), Lt(a, b)) {
+    match h return([h/right]) { Or(Eq(Nat, a, h/right), Lt(a, h/right)) }
+    case @leRefl { orLeft(Eq(Nat, a, a), Lt(a, a), eqRefl(Nat, a)) }
+    case @leStep(h/r, h/h) {
+        // goal: Or(Eq(Nat, a, succ(h/r)), Le(succ(a), succ(h/r)))
+        // ...which is implied by Or(Eq(Nat, a, succ(h/r)), Le(a, h/r))
+        // ...which is, in turn, implied by Le(a, h/r)
+
+        // leImpliesEqOrLt(a, h/r, h/h): Or(Eq(Nat, a, h/r), Lt(a, h/r))
+        orRight(
+            Eq(Nat, a, succ(h/r)),
+            Le(succ(a), succ(h/r)),
+            succPreservesOrder(
+                a,
+                h/r,
+                match leImpliesEqOrLt(a, h/r, h/h) return { Le(a, h/r) }
+                case @orLeft(ih/value) {
+                    // ih/value: Eq(Nat, a, h/r)
+                    match ih/value return([ih/value/right]) { Le(a, ih/value/right) }
+                    case @eqRefl { leRefl(a) }
+                } case @orRight(ih/value) {
+                    // ih/value: Lt(a, h/r)
+                    ltImpliesLe(a, h/r, ih/value)
+                }
+            )
+        )
+    }
+};
+
+def leTransitive = func leTransitive(@a: Nat, @b: Nat, @c: Nat, dec @hAb: Le(a, b), @hBc: Le(b, c)): Le(a, c) {
+    match hAb return([hAb/right]) { For(c2: Nat, hBc2: Le(hAb/right, c2)): Le(a, c2) }
+    case @leRefl {
+        func(c2: Nat, hBc2: Le(a, c2)): Le(a, c2) { hBc2 }
+    } case @leStep(hAb/r, hAb/h) {
+        // hAb/h: Le(a, hAb/r)
+        func(c2: Nat, hBc2: Le(succ(hAb/r), c2)): Le(a, c2) {
+            leTransitive(
+                @a,
+                @b: hAb/r,
+                @c: c2,
+                @hAb: hAb/h,
+                @hBc: ltImpliesLe(hAb/r, c2, hBc2),
+            )
+        }
+    }(c, hBc)
+};
+
+def removingSuccPreservesOrder = func removingSuccPreservesOrder(a: Nat, b: Nat, dec succALeSuccB: Le(succ(a), succ(b))): Le(a, b) {
+    match succALeSuccB
+    return([succB0/right]) {
+        match succB0/right
+        return {
+            Prop
+        } case @zero {
+            True
+        } case @succ(succB0/pred) {
+            Le(a, succB0/pred)
+        }
+    } case @leRefl {
+        leRefl(a)
+    } case @leStep(succALeSuccB/r, succALeSuccB/h) {
+        ltImpliesLe(a, succALeSuccB/r, succALeSuccB/h)
+    }
+};
+
+def subLtHelper = func subLtHelper(dec a: Nat): For(b: Nat): Lt(sub(succ(a), succ(b)), succ(a)) {
+    func(b: Nat): Lt(sub(succ(a), succ(b)), succ(a)) {
+        match a return(aDependent) { Lt(sub(succ(aDependent), succ(b)), succ(aDependent)) }
+        case @zero {
+            leRefl(succ(zero))
+        } case @succ(a/pred) {
+            // subLtHelper(a/pred): For(c: Nat): Le(succ(sub(a/pred, c)), succ(a/pred))
+            // ...which implies Le(sub(a/pred, c), a/pred)
+            succPreservesOrder(
+                sub(succ(a/pred), b),
+                succ(a/pred),
+                match b return(bDependent) { Le(sub(succ(a/pred), bDependent), succ(a/pred)) }
+                case @zero {
+                    leRefl(succ(a/pred))
+                } case @succ(b/pred) {
+                    ltImpliesLe(
+                        sub(a/pred, b/pred),
+                        succ(a/pred),
+                        subLtHelper(a/pred)(b/pred),
+                    )
+                },
+            )
+        }
+    }
+};
+
+def subLt = func subLt(a: Nat, b: Nat): Lt(sub(succ(a), succ(b)), succ(a)) {
+    subLtHelper(a)(b)
+};
+
+def getDivStep = func getDivStep(bPred: Nat): For(a: Nat, ih: For(a2: Nat, ha2: Lt(a2, a)): Nat): Nat {
+    func divStep(a: Nat, ih: For(a2: Nat, ha2: Lt(a2, a)): Nat): Nat {
+        match lt(a, succ(bPred)) return { Nat }
+        case @false {
+            match a return(aDependent) { For(ihDependent: For(a2: Nat, ha2: Lt(a2, aDependent)): Nat): Nat }
+            case @zero {
+                func(ihDependent: For(a2: Nat, ha2: Lt(a2, zero)): Nat): Nat {
+                    zero
+                }
+            }
+            case @succ(a/pred) {
+                func(ihDependent: For(a2: Nat, ha2: Lt(a2, succ(a/pred))): Nat): Nat {
+                    succ(ihDependent(
+                        sub(succ(a/pred), succ(bPred)),
+                        subLt(a/pred, bPred),
+                    ))
+                }
+            }(ih)
+        }
+        case @true { zero }
+    }
+};
+
+def ltWellFoundedStrongInduction = func ltWellFoundedStrongInduction(dec x: Nat): For(x2: Nat, hx2: Le(x2, x)): Acc(Nat, Lt, x2) {
+    func(x2: Nat, hx2: Le(x2, x)): Acc(Nat, Lt, x2) {
+        match x return(xDependent) { For(hxDependent: Eq(Nat, x, xDependent), x2: Nat, hx2: Le(x2, xDependent)): Acc(Nat, Lt, x2) }
+        case @zero {
+            func(hxDependent: Eq(Nat, x, zero), x2: Nat, hx2: Le(x2, zero)): Acc(Nat, Lt, x2) {
+                match x2 return(x2Dependent) { For(hx2Dependent: Le(x2Dependent, zero)): Acc(Nat, Lt, x2Dependent) }
+                case @zero {
+                    func(_: Le(zero, zero)): Acc(Nat, Lt, zero) {
+                        accIntro(Nat, Lt, zero, func ih(y: Nat, hy: Lt(y, zero)): Acc(Nat, Lt, y) {
+                            match ltZero(y, hy) return { Acc(Nat, Lt, y) }
+                        })
+                    }
+                } case @succ(x2/pred) {
+                    func(hx2Dependent: Le(succ(x2/pred), zero)): Acc(Nat, Lt, succ(x2/pred)) {
+                        // Impossible: succ(x2/pred) <= zero
+                        match ltZero(x2/pred, hx2Dependent) return { Acc(Nat, Lt, succ(x2/pred)) }
+                    }
+                }(hx2)
+            }
+        } case @succ(x/pred) {
+            func(hxDependent: Eq(Nat, x, succ(x/pred)), x2: Nat, hx2: Le(x2, succ(x/pred))): Acc(Nat, Lt, x2) {
+                // Either x2 is _equal to_ x, or it is _strictly less than_ x.
+                match leImpliesEqOrLt(x2, succ(x/pred), hx2) return { Acc(Nat, Lt, x2) }
+                case @orLeft(hx2_/value) {
+                    // hx2_/value: Eq(Nat, x2, succ(x/pred))
+                    accIntro(Nat, Lt, x2, func accIh(y: Nat, hy: Lt(y, x2)): Acc(Nat, Lt, y) {
+                        ltWellFoundedStrongInduction(x/pred)(
+                            y,
+                            removingSuccPreservesOrder(
+                                y,
+                                x/pred,
+                                match hx2_/value return([hx2_value/right]) { Le(succ(y), hx2_value/right) }
+                                case @eqRefl { hy },
+                            ),
+                        )
+                    })
+                } case @orRight(hx2_/value) {
+                    // hx2_/value: Le(succ(x2), succ(x/pred))
+                    // ...which implies Le(x2, x/pred)
+                    accIntro(Nat, Lt, x2, func accIh(y: Nat, hy: Lt(y, x2)): Acc(Nat, Lt, y) {
+                        // hy: Le(succ(y), x2)
+                        // ...by the transitive property of Le, this implies Le(succ(y), x/pred), or in other words, Lt(y, x/pred)
+                        ltWellFoundedStrongInduction(x/pred)(
+                            y,
+                            ltImpliesLe(
+                                y,
+                                x/pred,
+                                leTransitive(
+                                    @a: succ(y),
+                                    @b: x2,
+                                    @c: x/pred,
+                                    @hAb: hy,
+                                    @hBc: removingSuccPreservesOrder(
+                                        x2,
+                                        x/pred,
+                                        hx2_/value,
+                                    ),
+                                ),
+                            ),
+                        )
+                    })
+                }
+            }
+        }(eqRefl(Nat, x), x2, hx2)
+    }
+};
+
+def ltWellFounded = func ltWellFounded(x: Nat): Acc(Nat, Lt, x) {
+    ltWellFoundedStrongInduction(x)(x, leRefl(x))
+};
+
+func wellFoundedDivision(a: Nat, bPred: Nat): Nat {
+    wfFix(
+        Nat,
+        Lt,
+        func(_: Nat): Set { Nat },
+        getDivStep(bPred),
+        a,
+        ltWellFounded(a),
+    )
+}
